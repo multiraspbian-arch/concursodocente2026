@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etapas del Proceso | Portal CNSC Concurso Docente</title>
+    <meta name="description"
+        content="Conoce paso a paso las etapas del concurso docente CNSC: inscripción, pruebas escritas, valoración de antecedentes, lista de elegibles y nombramiento.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 13.33%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale"><i
+                        class="fas fa-robot"></i> IA Especializada</a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale"><i
+                        class="fab fa-whatsapp"></i> Simulacro</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">Etapas del Proceso</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-teal-500 via-teal-600 to-cyan-700 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm"><i
+                        class="fas fa-route mr-2"></i>Módulo 2 de 15</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Etapas del Proceso de Selección</h2>
+                <p class="text-xl text-teal-100 max-w-3xl leading-relaxed"><strong>Conocer cada etapa es tu primera
+                        ventaja competitiva.</strong> Miles de aspirantes pierden puntos valiosos por desconocer los
+                    plazos, documentos y requisitos de cada fase. ¿Serás uno de ellos?</p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">7</span><span class="text-sm block">Etapas críticas</span></div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">6-12</span><span class="text-sm block">Meses de proceso</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale"><i
+                            class="fas fa-robot"></i> Consultar IA Especializada</a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Quiero%20practicar%20simulacro%20de%20Etapas%20del%20Proceso"
+                    class="simulacro-btn"><i class="fas fa-play-circle"></i> ¡Evalúate con el Simulacro!</a>
+            </div>
+        </section>
+
+        <!-- Alert -->
+        <div
+            class="bg-gradient-to-r from-teal-50 to-cyan-50 border-l-4 border-teal-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-teal-500 text-white p-3 rounded-full shrink-0"><i class="fas fa-clock text-xl"></i></div>
+                <div>
+                    <h3 class="font-bold text-teal-800 text-lg mb-2">⏰ El tiempo es tu mayor enemigo en este proceso
+                    </h3>
+                    <p class="text-teal-700">Cada año, cientos de aspirantes son <strong>eliminados
+                            automáticamente</strong> por no cumplir plazos, entregar documentos incompletos o no pagar
+                        el PIN a tiempo. No dejes tu sueño al azar. Conoce cada etapa como la palma de tu mano.</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift"><img
+                    src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&q=80" alt="Inscripción">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">📝 Inscripción en SIMO</p>
+                    <p class="text-white/80 text-sm">Primera etapa crítica</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift"><img
+                    src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?w=600&q=80" alt="Pruebas">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">📋 Pruebas Escritas</p>
+                    <p class="text-white/80 text-sm">Evaluación de competencias</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift"><img
+                    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&q=80" alt="Nombramiento">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🏆 Lista de Elegibles</p>
+                    <p class="text-white/80 text-sm">Tu meta final</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-teal-700 mb-6 flex items-center gap-3"><span
+                            class="bg-teal-100 p-3 rounded-xl"><i class="fas fa-map-signs"></i></span>Visión General del
+                        Proceso</h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">El concurso de méritos para docentes y directivos docentes es
+                            un proceso <strong>largo, exigente pero absolutamente alcanzable</strong> si te preparas
+                            correctamente. Desde la publicación de la convocatoria hasta el nombramiento pueden pasar
+                            entre 6 y 12 meses, dependiendo de la entidad territorial.</p>
+                        <p class="text-lg leading-relaxed">La buena noticia es que <strong>cada etapa tiene reglas
+                                claras y transparentes</strong>. No hay sorpresas para quien se prepara. Los aspirantes
+                            que conocen el proceso a fondo tienen una ventaja psicológica enorme: saben qué esperar,
+                            cuándo actuar, y cómo maximizar sus oportunidades.</p>
+
+                        <div class="bg-gradient-to-r from-teal-50 to-cyan-50 p-6 rounded-xl my-6">
+                            <h4 class="font-bold text-teal-800 mb-4"><i class="fas fa-lightbulb mr-2"></i>¿Por qué es
+                                crucial conocer las etapas?</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-teal-500 mt-1"></i><span><strong>Planificación
+                                            estratégica:</strong> Puedes organizar tu tiempo de estudio según el
+                                        cronograma oficial</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-teal-500 mt-1"></i><span><strong>Evitar
+                                            eliminación automática:</strong> Cumples todos los requisitos y plazos sin
+                                        sorpresas</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-teal-500 mt-1"></i><span><strong>Maximizar
+                                            puntaje:</strong> Preparas mejor los documentos para valoración de
+                                        antecedentes</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-teal-500 mt-1"></i><span><strong>Reclamar
+                                            derechos:</strong> Sabes cuándo y cómo presentar recursos si hay
+                                        inconsistencias</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Timeline -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-teal-700 mb-8 flex items-center gap-3"><span
+                            class="bg-teal-100 p-3 rounded-xl"><i class="fas fa-tasks"></i></span>Las 7 Etapas del
+                        Concurso</h3>
+
+                    <div class="space-y-6">
+                        <!-- Etapa 1 -->
+                        <div class="relative pl-10 pb-8 border-l-4 border-blue-500">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 bg-blue-500 rounded-full -translate-x-1/2 flex items-center justify-center text-white font-bold">
+                                1</div>
+                            <div class="bg-blue-50 p-6 rounded-xl hover-lift transition">
+                                <h4 class="font-bold text-xl text-blue-800 mb-3">📢 Convocatoria y Publicación</h4>
+                                <p class="text-gray-700 mb-3">La CNSC publica la convocatoria en su página web y en el
+                                    SIMO. Aquí se definen las vacantes (OPEC), requisitos, cronograma, y reglas del
+                                    juego. <strong>Este es el momento de actuar inmediatamente.</strong></p>
+                                <div class="bg-white/70 p-4 rounded-lg">
+                                    <p class="text-sm text-blue-700"><strong>💡 Consejo de experto:</strong> Lee la
+                                        convocatoria completa, especialmente los anexos técnicos. Muchos aspirantes solo
+                                        leen el cronograma y pierden información crucial sobre requisitos específicos de
+                                        cada cargo.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Etapa 2 -->
+                        <div class="relative pl-10 pb-8 border-l-4 border-green-500">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 bg-green-500 rounded-full -translate-x-1/2 flex items-center justify-center text-white font-bold">
+                                2</div>
+                            <div class="bg-green-50 p-6 rounded-xl hover-lift transition">
+                                <h4 class="font-bold text-xl text-green-800 mb-3">📝 Inscripción en SIMO</h4>
+                                <p class="text-gray-700 mb-3">Te registras en el Sistema de Apoyo para la Igualdad, el
+                                    Mérito y la Oportunidad (<strong>SIMO</strong>). Aquí seleccionas el OPEC de tu
+                                    interés, cargas documentos y realizas el pago del PIN de inscripción.</p>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                                    <div class="bg-white/70 p-4 rounded-lg"><strong>✅ Documentos requeridos:</strong>
+                                        <ul class="text-sm mt-2 space-y-1">
+                                            <li>• Documento de identidad</li>
+                                            <li>• Título profesional o acta de grado</li>
+                                            <li>• Certificaciones laborales</li>
+                                            <li>• Tarjeta profesional (si aplica)</li>
+                                        </ul>
+                                    </div>
+                                    <div class="bg-white/70 p-4 rounded-lg"><strong>⚠️ Errores fatales:</strong>
+                                        <ul class="text-sm mt-2 space-y-1">
+                                            <li>• PDFs ilegibles o muy pesados</li>
+                                            <li>• Seleccionar OPEC sin verificar requisitos</li>
+                                            <li>• No pagar el PIN a tiempo</li>
+                                            <li>• No guardar comprobante</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Etapa 3 -->
+                        <div class="relative pl-10 pb-8 border-l-4 border-yellow-500">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 bg-yellow-500 rounded-full -translate-x-1/2 flex items-center justify-center text-white font-bold">
+                                3</div>
+                            <div class="bg-yellow-50 p-6 rounded-xl hover-lift transition">
+                                <h4 class="font-bold text-xl text-yellow-800 mb-3">✔️ Verificación de Requisitos Mínimos
+                                </h4>
+                                <p class="text-gray-700 mb-3">La CNSC verifica si cumples los requisitos mínimos del
+                                    cargo (formación académica, experiencia, etc.). Publican lista de <strong>admitidos
+                                        y no admitidos</strong>.</p>
+                                <div class="bg-white/70 p-4 rounded-lg">
+                                    <p class="text-sm text-yellow-700"><strong>🔔 Importante:</strong> Si quedas como
+                                        "no admitido", tienes un plazo corto para presentar <strong>reclamación</strong>
+                                        con los soportes que demuestren tu cumplimiento. ¡No te quedes callado si crees
+                                        que hay un error!</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Etapa 4 -->
+                        <div class="relative pl-10 pb-8 border-l-4 border-purple-500">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 bg-purple-500 rounded-full -translate-x-1/2 flex items-center justify-center text-white font-bold">
+                                4</div>
+                            <div class="bg-purple-50 p-6 rounded-xl hover-lift transition">
+                                <h4 class="font-bold text-xl text-purple-800 mb-3">📋 Pruebas Escritas de Competencias
+                                </h4>
+                                <p class="text-gray-700 mb-3">El día más importante del proceso. Presentas las pruebas
+                                    tipo ICFES que evalúan tus competencias. <strong>Este examen define si continúas o
+                                        quedas eliminado.</strong></p>
+                                <div class="overflow-x-auto mt-4">
+                                    <table class="w-full text-sm">
+                                        <thead class="bg-purple-200">
+                                            <tr>
+                                                <th class="p-3 text-left rounded-l-lg">Componente</th>
+                                                <th class="p-3 text-left">Peso Docentes</th>
+                                                <th class="p-3 text-left rounded-r-lg">Peso Directivos</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y bg-white">
+                                            <tr>
+                                                <td class="p-3">Lectura Crítica</td>
+                                                <td class="p-3 font-bold text-purple-700">25%</td>
+                                                <td class="p-3">17.5%</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="p-3">Razonamiento Cuantitativo</td>
+                                                <td class="p-3 font-bold text-purple-700">25%</td>
+                                                <td class="p-3">17.5%</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="p-3">Competencias Pedagógicas</td>
+                                                <td class="p-3 font-bold text-purple-700">25%</td>
+                                                <td class="p-3">17.5%</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="p-3">Competencias Ciudadanas</td>
+                                                <td class="p-3 font-bold text-purple-700">25%</td>
+                                                <td class="p-3">17.5%</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="p-3">Entrevista (solo directivos)</td>
+                                                <td class="p-3">-</td>
+                                                <td class="p-3 font-bold text-purple-700">10%</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div
+                                    class="mt-4 p-4 bg-gradient-to-r from-green-100 to-emerald-100 rounded-lg border border-green-300">
+                                    <p class="text-green-800 font-semibold"><i class="fas fa-star mr-2"></i>¿Quieres
+                                        saber cómo te irá en la prueba real? <a href="https://wa.me/573124114522"
+                                            class="underline">Practica con nuestro simulacro</a> — es la mejor forma de
+                                        identificar tus fortalezas y debilidades antes del examen.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Etapa 5 -->
+                        <div class="relative pl-10 pb-8 border-l-4 border-orange-500">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 bg-orange-500 rounded-full -translate-x-1/2 flex items-center justify-center text-white font-bold">
+                                5</div>
+                            <div class="bg-orange-50 p-6 rounded-xl hover-lift transition">
+                                <h4 class="font-bold text-xl text-orange-800 mb-3">📑 Valoración de Antecedentes</h4>
+                                <p class="text-gray-700 mb-3">Solo para quienes superan las pruebas escritas. Se evalúa
+                                    tu formación académica y experiencia profesional. <strong>Vale entre 20% y 30% del
+                                        puntaje total.</strong></p>
+                                <div class="grid grid-cols-2 gap-4 mt-4">
+                                    <div class="text-center p-4 bg-white/70 rounded-lg">
+                                        <div class="text-3xl font-bold text-orange-600">65-70%</div>
+                                        <p class="text-sm text-gray-500">Formación Académica</p>
+                                    </div>
+                                    <div class="text-center p-4 bg-white/70 rounded-lg">
+                                        <div class="text-3xl font-bold text-orange-600">30-35%</div>
+                                        <p class="text-sm text-gray-500">Experiencia Laboral</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Etapa 6 -->
+                        <div class="relative pl-10 pb-8 border-l-4 border-rose-500">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 bg-rose-500 rounded-full -translate-x-1/2 flex items-center justify-center text-white font-bold">
+                                6</div>
+                            <div class="bg-rose-50 p-6 rounded-xl hover-lift transition">
+                                <h4 class="font-bold text-xl text-rose-800 mb-3">📊 Conformación Lista de Elegibles</h4>
+                                <p class="text-gray-700 mb-3">Se suman todos los puntajes y se genera la <strong>lista
+                                        de elegibles</strong> ordenada de mayor a menor. Tu posición en esta lista
+                                    determina si serás nombrado.</p>
+                                <p class="text-gray-600 text-sm mt-3">La lista de elegibles tiene una <strong>vigencia
+                                        de hasta 4 años</strong>. Si no eres llamado inmediatamente, permaneces en la
+                                    lista para futuras vacantes.</p>
+                            </div>
+                        </div>
+
+                        <!-- Etapa 7 -->
+                        <div class="relative pl-10 border-l-4 border-emerald-500">
+                            <div
+                                class="absolute left-0 top-0 w-8 h-8 bg-emerald-500 rounded-full -translate-x-1/2 flex items-center justify-center text-white font-bold">
+                                7</div>
+                            <div class="bg-emerald-50 p-6 rounded-xl hover-lift transition">
+                                <h4 class="font-bold text-xl text-emerald-800 mb-3">🎉 Nombramiento y Periodo de Prueba
+                                </h4>
+                                <p class="text-gray-700 mb-3">Cuando hay una vacante, llaman al primero en la lista. Si
+                                    aceptas, recibes el <strong>nombramiento en periodo de prueba</strong> (4 a 12
+                                    meses). Al aprobar la evaluación de desempeño, te inscriben en <strong>carrera
+                                        docente</strong>.</p>
+                                <div class="bg-white/70 p-4 rounded-lg mt-4">
+                                    <p class="text-emerald-700"><strong>🏅 Esta es la meta:</strong> Inscripción en
+                                        carrera docente = estabilidad laboral, escalafón, prestaciones, y la
+                                        satisfacción de haber logrado tu sueño por mérito propio.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CTA -->
+                <article
+                    class="bg-gradient-to-r from-teal-500 via-cyan-600 to-teal-700 rounded-2xl shadow-xl p-8 text-white animate-fade-in-up">
+                    <div class="text-center">
+                        <i class="fas fa-rocket text-6xl mb-4 opacity-80"></i>
+                        <h3 class="text-3xl font-extrabold mb-4">¿Listo para enfrentar el proceso?</h3>
+                        <p class="text-lg text-teal-100 mb-6 max-w-2xl mx-auto">Ahora que conoces las etapas, el
+                            siguiente paso es <strong>prepararte para la prueba escrita</strong>. Es el filtro más
+                            exigente del proceso — pero con la preparación correcta, tú puedes superarlo.</p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://wa.me/573124114522"
+                                class="bg-white text-teal-700 px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2"><i
+                                    class="fab fa-whatsapp text-2xl"></i> Iniciar Simulacro</a>
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 border-2 border-white/30"><i
+                                    class="fas fa-robot"></i> IA Especializada</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-institutional mb-4"><i
+                            class="fas fa-calendar-alt text-teal-500 mr-2"></i>Cronograma Típico</h4>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex items-center gap-3 p-3 bg-blue-50 rounded-lg"><span
+                                class="w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center text-xs font-bold">1-2</span><span>Publicación
+                                y registro (2-4 semanas)</span></div>
+                        <div class="flex items-center gap-3 p-3 bg-green-50 rounded-lg"><span
+                                class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-xs font-bold">3-4</span><span>Verificación
+                                requisitos (2-3 semanas)</span></div>
+                        <div class="flex items-center gap-3 p-3 bg-purple-50 rounded-lg"><span
+                                class="w-8 h-8 bg-purple-500 text-white rounded-full flex items-center justify-center text-xs font-bold">5-6</span><span>Pruebas
+                                escritas (1 día)</span></div>
+                        <div class="flex items-center gap-3 p-3 bg-orange-50 rounded-lg"><span
+                                class="w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center text-xs font-bold">7-8</span><span>Valoración
+                                antecedentes (4-6 semanas)</span></div>
+                        <div class="flex items-center gap-3 p-3 bg-emerald-50 rounded-lg"><span
+                                class="w-8 h-8 bg-emerald-500 text-white rounded-full flex items-center justify-center text-xs font-bold">9+</span><span>Lista
+                                elegibles y nombramientos</span></div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="block bg-gradient-to-r from-purple-600 to-purple-700 text-white p-4 rounded-xl text-center hover-lift font-semibold mb-3"><i
+                            class="fas fa-robot text-xl mb-1 block"></i>Consultar IA Especializada</a>
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl text-center hover-lift font-semibold"><i
+                            class="fab fa-whatsapp text-xl mb-1 block"></i>¡Hacer Simulacro!</a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="marco_legal.html" class="flex items-center gap-3 text-institutional hover:text-hope transition"><i
+                    class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">Marco
+                        Legal</span></div>
+            </a>
+            <span class="text-gray-400 text-sm">2 de 15</span>
+            <a href="el_simo.html" class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">El SIMO</span></div><i class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div><button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i
+                    class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! 👋 ¿Tienes dudas sobre alguna etapa del proceso? También puedes
+                consultar nuestra <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                    target="_blank" class="underline font-semibold">IA Especializada</a>.</div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form"><input type="text" id="chat-input"
+                    placeholder="Escribe tu pregunta..." class="chat-input"><button type="submit"
+                    class="chat-send-btn"><i class="fas fa-paper-plane"></i></button></form>
+        </div>
+    </div>
+    <script src="js/shared.js"></script>
+</body>
+
+</html>

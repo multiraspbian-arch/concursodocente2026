@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razonamiento Cuantitativo para Docentes | Portal CNSC</title>
+    <meta name="description"
+        content="Domina las matemáticas del concurso docente. Lógica, estadística, proporciones y resolución de problemas cotidianos en el aula. Supera tus miedos hoy.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 46.67%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fas fa-robot"></i> IA Especializada
+                </a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fab fa-whatsapp"></i> Simulacro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">Razonamiento Cuantitativo</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-blue-600 via-blue-700 to-cyan-800 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm">
+                    <i class="fas fa-calculator mr-2"></i>Módulo 7 de 15
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Razonamiento Cuantitativo: Sin Miedo
+                    al Éxito</h2>
+                <p class="text-xl text-blue-100 max-w-3xl leading-relaxed">
+                    ¿Te aterra el componente matemático? No eres el único. El 70% de los docentes pierden el mayor
+                    número de puntos aquí. Pero aquí está el secreto: <strong>no es un examen de cálculo
+                        diferencial</strong>, es un examen de lógica y sentido común. Aprende a pensar matemáticamente y
+                    le ganarás a la estadística.
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span class="text-2xl font-bold">25
+                            pts</span><span class="text-sm block">Peso directo</span></div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span class="text-2xl font-bold">120
+                            s</span><span class="text-sm block">Por pregunta</span></div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale">
+                        <i class="fas fa-robot"></i> Consultar IA Especializada
+                    </a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Quiero%20vencer%20mis%20miedos%20matematicos%20con%20el%20simulacro"
+                    class="simulacro-btn">
+                    <i class="fas fa-play-circle"></i> ¡Vence las mates con el Simulacro!
+                </a>
+            </div>
+        </section>
+
+        <!-- Persuasive Alert -->
+        <div
+            class="bg-gradient-to-r from-blue-50 to-cyan-50 border-l-4 border-blue-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-blue-500 text-white p-3 rounded-full shrink-0"><i class="fas fa-rocket text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-blue-800 text-lg mb-2">🚀 Matemáticas para NO matemáticos</h3>
+                    <p class="text-blue-700 leading-relaxed">¿Sabías que la mayoría de preguntas de razonamiento
+                        cuantitativo se pueden resolver sin hacer una sola operación compleja? La CNSC evalúa tu
+                        <strong>capacidad de análisis de situaciones</strong>. Si aprendes a identificar la variable
+                        clave, la respuesta salta a la vista. <strong>No dejes que el pánico te bloquee.</strong> El
+                        nombramiento te espera al otro lado de este módulo.</p>
+                    <a href="https://wa.me/573124114522"
+                        class="inline-block mt-3 text-blue-800 font-semibold hover:text-blue-900 border-b-2 border-blue-200">Aprende
+                        trucos de respuesta rápida en WhatsApp →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift">
+                <img src="https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?w=600&q=80"
+                    alt="Lógica Matemática">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">⚖️ Lógica y Proporción</p>
+                    <p class="text-white/80 text-sm">Regla de 3 y porcentajes aplicados</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Estadística">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">📈 Interpretación de Gráficos</p>
+                    <p class="text-white/80 text-sm">Media, moda y probabilidad escolar</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift">
+                <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=600&q=80"
+                    alt="Resolución de Problemas">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">💡 Solución de Problemas</p>
+                    <p class="text-white/80 text-sm">Casos cotidianos de gestión escolar</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- Los 3 Pilares del Razonamiento Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-blue-700 mb-6 flex items-center gap-3">
+                        <span class="bg-blue-100 p-3 rounded-xl"><i class="fas fa-shapes"></i></span>
+                        Los 3 Ejes que SÍ salen en el examen
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            Olvida las derivadas y las integrales. La CNSC se centra en la <strong>matemática de la vida
+                                real</strong> enfocada al entorno docente.
+                        </p>
+
+                        <div class="space-y-6 my-6">
+                            <div class="flex items-start gap-4 p-5 bg-blue-50 rounded-xl border-l-4 border-blue-400">
+                                <div>
+                                    <h4 class="font-bold text-blue-800">1. Estadística y Probabilidad</h4>
+                                    <p class="text-sm">¿Cómo interpretas los resultados de las pruebas Saber de tus
+                                        alumnos? Mediana, promedios y varianza. No necesitas calculadora, necesitas
+                                        <strong>analizar tendencias</strong>.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4 p-5 bg-cyan-50 rounded-xl border-l-4 border-cyan-400">
+                                <div>
+                                    <h4 class="font-bold text-cyan-800">2. Geometría y Medición</h4>
+                                    <p class="text-sm">Áreas, volúmenes y perímetros básicos. Situaciones como "cuántos
+                                        pupitres caben en un salón" o "cuánta pintura se necesita para la cancha".</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex items-start gap-4 p-5 bg-indigo-50 rounded-xl border-l-4 border-indigo-400">
+                                <div>
+                                    <h4 class="font-bold text-indigo-800">3. Aritmética Dinámica</h4>
+                                    <p class="text-sm">Porcentajes, fracciones y razones. Casi el 50% de la prueba de
+                                        razonamiento se resuelve con una <strong>Regla de Tres Simple</strong> bien
+                                        planteada.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            <strong>🎯 Persuasión:</strong> El mayor error es intentar resolver todo con fórmulas
+                            largas. El examen está diseñado para que, si usas la lógica, resuelvas la pregunta en 40
+                            segundos. Así te sobran 80 segundos para las de Lectura Crítica. Nuestro simulacro te enseña
+                            los <strong>atajos mentales</strong> que los matemáticos usan.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- El Método de las 3 Etapas Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-cyan-700 mb-6 flex items-center gap-3">
+                        <span class="bg-cyan-100 p-3 rounded-xl"><i class="fas fa-brain"></i></span>
+                        Método Ganador: Comprender, Plantear, Resolver
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            No empieces a rayar el papel como un loco. Sigue este orden religioso para no caer en las
+                            trampas del ICFES/CNSC.
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+                                <h4 class="font-bold text-gray-800 mb-2">🧐 Paso 1: Filtro de Datos</h4>
+                                <p class="text-xs">Identifica qué te preguntan (la incógnita) y qué datos te dan. Ignora
+                                    la paja. A veces te dan el nombre del colegio o la fecha y eso no sirve para nada.
+                                </p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-200">
+                                <h4 class="font-bold text-gray-800 mb-2">📏 Paso 2: El Modelo</h4>
+                                <p class="text-xs">¿Es una suma? ¿Es una relación de porcentajes? Dibuja un pequeño
+                                    esquema si es necesario. Visualizar el problema reduce el error en un 60%.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-blue-600 text-white p-6 rounded-xl shadow-lg">
+                            <h4 class="font-bold mb-2"><i class="fas fa-magic mr-2"></i>El Truco Pro: Trabaja desde las
+                                opciones</h4>
+                            <p class="text-sm">A veces es más fácil probar las 4 opciones de respuesta en el problema
+                                que resolver el problema desde cero. Si la opción A dice 50 y al sumarla todo cuadra,
+                                ¡esa es! Ganaste 2 minutos de vida. <strong>Este secreto vale oro.</strong></p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CTA Section Central -->
+                <article
+                    class="bg-gradient-to-r from-blue-700 via-cyan-700 to-blue-900 rounded-2xl shadow-xl p-8 text-white animate-fade-in-up">
+                    <div class="text-center">
+                        <i class="fas fa-chart-pie text-6xl mb-4 opacity-80"></i>
+                        <h3 class="text-3xl font-extrabold mb-4">¿Quieres dejar de adivinar en matemáticas?</h3>
+                        <p class="text-lg text-blue-100 mb-6 max-w-2xl mx-auto">
+                            No entres en pánico. Entra en el simulacro. Aprende a dominar las proporciones y la
+                            estadística escolar con ejercicios que parecen sacados del examen real. <strong>Tú puedes
+                                con los números.</strong>
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://wa.me/573124114522?text=Quiero%20el%20simulacro%20de%20razonamiento%20cuantitativo"
+                                class="bg-white text-blue-700 px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2">
+                                <i class="fab fa-whatsapp text-2xl"></i> Solicitar Simulacro de Mates
+                            </a>
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 border-2 border-white/30">
+                                <i class="fas fa-robot text-xl"></i> IA Especializada
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FAQ Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-institutional mb-6 flex items-center gap-3">
+                        <span class="bg-blue-100 p-3 rounded-xl"><i class="fas fa-question-circle"></i></span>
+                        Dudas del Componente Cuantitativo
+                    </h3>
+                    <div class="space-y-4">
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary
+                                class="p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-100 transition flex items-center justify-between">
+                                <span>¿Se puede usar calculadora en el examen?</span>
+                                <i class="fas fa-chevron-down group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <div class="p-5 pt-0 text-gray-600">
+                                <p><strong>NO.</strong> Ni física ni el celular. Por eso las operaciones son sencillas.
+                                    Si te sale un resultado con 8 decimales, probablemente planteaste mal el problema.
+                                    La CNSC busca lógica, no precisión de ingeniería.</p>
+                            </div>
+                        </details>
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary
+                                class="p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-100 transition flex items-center justify-between">
+                                <span>Soy docente de Artes, ¿el examen es el mismo que para los de Matemáticas?</span>
+                                <i class="fas fa-chevron-down group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <div class="p-5 pt-0 text-gray-600">
+                                <p>Este componente es <strong>Básico y Común</strong>. Es el mismo para todos los
+                                    docentes de cualquier área. Así que aunque seas de Música o Deportes, debes dominar
+                                    estas bases. ¡No te quedes atrás!</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <!-- Data Card -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-blue-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-percent text-blue-500"></i> Temas más Frecuentes
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="p-3 bg-blue-50 rounded-lg">
+                            <div class="flex justify-between mb-1 text-[10px] uppercase font-bold text-blue-700">
+                                <span>Porcentajes / Regla de 3</span><span>45%</span></div>
+                            <div class="w-full bg-gray-200 rounded-full h-1.5">
+                                <div class="bg-blue-600 h-1.5 rounded-full" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-cyan-50 rounded-lg">
+                            <div class="flex justify-between mb-1 text-[10px] uppercase font-bold text-cyan-700">
+                                <span>Gráficos y Tablas</span><span>30%</span></div>
+                            <div class="w-full bg-gray-200 rounded-full h-1.5">
+                                <div class="bg-cyan-600 h-1.5 rounded-full" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-indigo-50 rounded-lg">
+                            <div class="flex justify-between mb-1 text-[10px] uppercase font-bold text-indigo-700">
+                                <span>Sucesiones y Lógica</span><span>25%</span></div>
+                            <div class="w-full bg-gray-200 rounded-full h-1.5">
+                                <div class="bg-indigo-600 h-1.5 rounded-full" style="width: 25%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="block bg-gradient-to-r from-purple-600 to-purple-700 text-white p-4 rounded-xl text-center hover-lift font-semibold mb-3 shadow-md">
+                        <i class="fas fa-robot text-2xl mb-1 block"></i>
+                        IA Especializada
+                    </a>
+
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl text-center hover-lift font-semibold shadow-lg">
+                        <i class="fab fa-whatsapp text-2xl mb-1 block"></i>
+                        ¡Hacer Simulacro!
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="lectura_critica.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <i class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">Lectura
+                        Crítica</span></div>
+            </a>
+            <span class="text-gray-400 text-sm">7 de 15</span>
+            <a href="competencias_pedagogicas.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">Competencias Pedagógicas</span></div>
+                <i class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! ➕ ¿Te asustan los números? Te prometo que con los trucos de nuestro
+                simulacro las matemáticas te parecerán un juego de niños. ¡O pregunta a la <a
+                    href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="underline font-bold">IA Especializada</a> para que te explique cualquier ejercicio paso a
+                paso!</div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Escribe tu pregunta..." class="chat-input">
+                <button type="submit" class="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+</body>
+
+</html>

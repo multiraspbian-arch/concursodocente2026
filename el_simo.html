@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El SIMO: Sistema de Selección Docente | Portal CNSC</title>
+    <meta name="description"
+        content="Guía completa sobre el SIMO (Sistema para la Igualdad, el Mérito y la Oportunidad). Aprende a registrarte, cargar documentos y elegir tu OPEC sin errores.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 20%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fas fa-robot"></i> IA Especializada
+                </a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fab fa-whatsapp"></i> Simulacro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">El SIMO</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-blue-700 via-blue-800 to-indigo-900 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm">
+                    <i class="fas fa-laptop-code mr-2"></i>Módulo 3 de 15
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">El SIMO: Tu Portal al Éxito</h2>
+                <p class="text-xl text-blue-100 max-w-3xl leading-relaxed">
+                    El <strong>SIMO</strong> es mucho más que una plataforma web; es el filtro tecnológico que decidirá
+                    si entras o no al concurso. Un error en la carga de un documento puede anular años de experiencia.
+                    <strong>Domina la plataforma hoy para no lamentarlo mañana.</strong>
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">100%</span><span class="text-sm block">Proceso Digital</span>
+                    </div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">+2M</span><span class="text-sm block">Usuarios Registrados</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale">
+                        <i class="fas fa-robot"></i> Consultar IA Especializada
+                    </a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Necesito%20ayuda%20con%20el%20SIMO%20y%20el%20simulacro"
+                    class="simulacro-btn">
+                    <i class="fas fa-play-circle"></i> ¡Evalúa tu Perfil con el Simulacro!
+                </a>
+            </div>
+        </section>
+
+        <!-- Persuasive Alert -->
+        <div
+            class="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-red-500 text-white p-3 rounded-full shrink-0"><i
+                        class="fas fa-exclamation-triangle text-xl"></i></div>
+                <div>
+                    <h3 class="font-bold text-red-800 text-lg mb-2">🚨 Alerta: El "SIMO-Pánico" es Real</h3>
+                    <p class="text-red-700 leading-relaxed">¿Sabías que el 40% de las reclamaciones del concurso son por
+                        documentos mal cargados en el SIMO? El sistema es implacable. Si el PDF no abre o no cumple el
+                        requisito, quedas fuera. No permitas que un error técnico robe tu plaza docente. <strong>Asegura
+                            tu conocimiento técnico tanto como tu conocimiento pedagógico.</strong></p>
+                    <a href="https://wa.me/573124114522"
+                        class="inline-block mt-3 text-red-800 font-semibold hover:text-red-900 border-b-2 border-red-200">¿Dudas
+                        sobre tus documentos? Pregúntanos por WhatsApp →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Plataforma SIMO">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">💻 Interface del Sistema</p>
+                    <p class="text-white/80 text-sm">Gestión total de carrera pública</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift">
+                <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600&q=80" alt="Documentos PDF">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">📄 Carga de Archivos</p>
+                    <p class="text-white/80 text-sm">Calidad y validez documental</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"
+                    alt="Estadísticas de empleo">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">📊 Selección de OPEC</p>
+                    <p class="text-white/80 text-sm">Estrategia de vacantes</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- Definición y Propósito -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-blue-700 mb-6 flex items-center gap-3">
+                        <span class="bg-blue-100 p-3 rounded-xl"><i class="fas fa-info-circle"></i></span>
+                        ¿Qué es realmente el SIMO?
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            SIMO significa <strong>Sistema para la Igualdad, el Mérito y la Oportunidad</strong>. Es la
+                            herramienta oficial de la Comisión Nacional del Servicio Civil (CNSC) para garantizar que el
+                            acceso al empleo público sea transparente y basado únicamente en el mérito.
+                        </p>
+
+                        <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-xl my-6">
+                            <h4 class="font-bold text-blue-800 mb-3">Las 5 Pilares del SIMO:</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-blue-500 mt-1"></i><span><strong>Registro
+                                            Único:</strong> Solo necesitas una cuenta para participar en todas las
+                                        convocatorias del país.</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-blue-500 mt-1"></i><span><span><strong>Hoja de
+                                                Vida Digital:</strong> Centraliza tus títulos, cursos y certificaciones
+                                            laborales en un solo lugar.</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-blue-500 mt-1"></i><span><strong>Oferta Pública
+                                            de Empleos (OPEC):</strong> Buscador avanzado de vacantes por ciudad,
+                                        requisitos y salario.</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-blue-500 mt-1"></i><span><strong>Pago
+                                            Integrado:</strong> Pasarela de pagos segura para adquirir los derechos de
+                                        participación (PIN).</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-blue-500 mt-1"></i><span><strong>Seguimiento en
+                                            Vivo:</strong> Consulta tus puntajes, citaciones y estado del proceso
+                                        24/7.</span></li>
+                            </ul>
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            No te dejes engañar por una interfaz que parece sencilla. Detrás del SIMO hay algoritmos que
+                            cruzan tus requisitos con los del perfil solicitado. Si no sabes "hablarle" al sistema
+                            cargando la información correcta en los campos correctos, el algoritmo te descartará antes
+                            de que un humano vea tu currículum.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- El Paso a Paso del Guerrero -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-indigo-700 mb-6 flex items-center gap-3">
+                        <span class="bg-indigo-100 p-3 rounded-xl"><i class="fas fa-shoe-prints"></i></span>
+                        Paso a Paso: Del Registro al Éxito
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-6">
+
+                        <div class="step-card p-6 bg-gray-50 rounded-xl border border-gray-200 hover-lift transition">
+                            <h4 class="font-bold text-lg text-indigo-800 mb-2">1. Creación de Cuenta y Perfil</h4>
+                            <p>Usa un correo electrónico que revises DIARIAMENTE. El sistema envía notificaciones
+                                críticas que pueden tener plazos de apenas 2 o 3 días para responder o reclamar. No uses
+                                correos institucionales que puedas perder si cambias de empleo.</p>
+                        </div>
+
+                        <div class="step-card p-6 bg-gray-50 rounded-xl border border-gray-200 hover-lift transition">
+                            <h4 class="font-bold text-lg text-indigo-800 mb-2">2. Carga Científica de Documentos</h4>
+                            <p>No escanees con el celular. Usa escáner de escritorio. Asegúrate de que los archivos
+                                pesen menos de 2MB pero tengan resolución legible. Los títulos deben mostrar claramente
+                                la fecha de grado y el nombre de la institución. Las certificaciones laborales deben
+                                incluir: fecha de inicio, fecha final, funciones y estar firmadas.</p>
+                        </div>
+
+                        <div class="step-card p-6 bg-gray-50 rounded-xl border border-gray-200 hover-lift transition">
+                            <h4 class="font-bold text-lg text-indigo-800 mb-2">3. Selección Estratégica de la OPEC</h4>
+                            <p>Usa los filtros de búsqueda. No te lances al primer cargo que veas. Revisa cuántos
+                                inscritos hay, la ubicación y si cumples los "Requisitos Mínimos" exactamente como están
+                                escritos. Si piden 2 años de experiencia y solo tienes 23 meses, el SIMO te eliminará
+                                automáticamente.</p>
+                        </div>
+
+                        <div class="step-card p-6 bg-gray-50 rounded-xl border border-gray-200 hover-lift transition">
+                            <h4 class="font-bold text-lg text-indigo-800 mb-2">4. Pago del PIN y Confirmación</h4>
+                            <p>El pago se hace por PSE o en bancos autorizados. Pero aquí está el truco: <strong>¡Debes
+                                    hacer clic en "Confirmar Empleo" DESPUÉS de pagar!</strong> Muchos pagan pero nunca
+                                confirman la inscripción. Sin confirmación, no hay examen.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Errores Fatales que debes Evitar -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-red-700 mb-6 flex items-center gap-3">
+                        <span class="bg-red-100 p-3 rounded-xl"><i class="fas fa-bomb"></i></span>
+                        Errores Fatales: Lo que te saca del Concurso
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-5 bg-red-50 rounded-xl border border-red-200">
+                            <h4 class="font-bold text-red-800 mb-2">❌ El Diploma "Cortado"</h4>
+                            <p class="text-sm text-gray-700">Subir fotos borrosas o documentos donde no se ve la fecha
+                                de grado. Para la CNSC, si no es legible, no existe.</p>
+                        </div>
+                        <div class="p-5 bg-red-50 rounded-xl border border-red-200">
+                            <h4 class="font-bold text-red-800 mb-2">❌ Esperar al Último Día</h4>
+                            <p class="text-sm text-gray-700">El SIMO colapsa siempre las últimas 48 horas. Si se cae la
+                                página y no pagaste, perdiste tu oportunidad de 2 años.</p>
+                        </div>
+                        <div class="p-5 bg-red-50 rounded-xl border border-red-200">
+                            <h4 class="font-bold text-red-800 mb-2">❌ No Actualizar Experiencia</h4>
+                            <p class="text-sm text-gray-700">Inscribirse con certificaciones viejas. Sube siempre el
+                                certificado actualizado con fecha de corte cercana a la inscripción.</p>
+                        </div>
+                        <div class="p-5 bg-red-50 rounded-xl border border-red-200">
+                            <h4 class="font-bold text-red-800 mb-2">❌ Confusión de Cargos</h4>
+                            <p class="text-sm text-gray-700">Inscribirse a un cargo de "Docente de Primaria" siendo
+                                Licenciado en Música, sin verificar si ese título es habilitante para primaria.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CTA Section -->
+                <article
+                    class="bg-gradient-to-r from-blue-600 via-indigo-700 to-blue-800 rounded-2xl shadow-xl p-8 text-white animate-fade-in-up">
+                    <div class="text-center">
+                        <i class="fas fa-desktop text-6xl mb-4 opacity-80"></i>
+                        <h3 class="text-3xl font-extrabold mb-4">¿Tu perfil es apto para el SIMO?</h3>
+                        <p class="text-lg text-blue-100 mb-6 max-w-2xl mx-auto">
+                            No solo basta con tener los papeles. Debes saber cómo evaluará la CNSC tu perfil. Nuestro
+                            simulacro incluye una sección de <strong>"Casos Administrativos de Carrera"</strong> que
+                            caen en el examen oficial.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://wa.me/573124114522?text=Quiero%20evaluar%20mi%20perfil%20SIMO%20con%20el%20simulacro"
+                                class="bg-white text-blue-700 px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2">
+                                <i class="fab fa-whatsapp text-2xl"></i> Quiero el Simulacro
+                            </a>
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 border-2 border-white/30">
+                                <i class="fas fa-robot text-xl"></i> Consultar IA Especializada
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FAQ Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-institutional mb-6 flex items-center gap-3">
+                        <span class="bg-blue-100 p-3 rounded-xl"><i class="fas fa-question-circle"></i></span>
+                        Dudas Frecuentes del SIMO
+                    </h3>
+                    <div class="space-y-4">
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary
+                                class="p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-100 transition flex items-center justify-between">
+                                <span>¿Puedo inscribirme a dos vacantes de la misma convocatoria?</span>
+                                <i class="fas fa-chevron-down group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <div class="p-5 pt-0 text-gray-600">
+                                <p><strong>No.</strong> Por ley, solo puedes inscribirte a UN empleo por convocatoria.
+                                    Si intentas pagar un segundo PIN para la misma convocatoria nacional docente, el
+                                    sistema no te lo permitirá o anulará ambas inscripciones.</p>
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary
+                                class="p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-100 transition flex items-center justify-between">
+                                <span>Olvidé mi contraseña y ya no tengo acceso al correo registrado. ¿Qué hago?</span>
+                                <i class="fas fa-chevron-down group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <div class="p-5 pt-0 text-gray-600">
+                                <p>Debes radicar una solicitud técnica ante la CNSC adjuntando copia de tu cédula para
+                                    que ellos actualicen tu correo manualmente. Esto puede tardar 15 días hábiles.
+                                    ¡Hazlo antes de que abran las inscripciones!</p>
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary
+                                class="p-5 cursor-pointer font-semibold text-gray-800 hover:bg-gray-100 transition flex items-center justify-between">
+                                <span>¿El SIMO califica mi hoja de vida automáticamente?</span>
+                                <i class="fas fa-chevron-down group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <div class="p-5 pt-0 text-gray-600">
+                                <p>No. Los documentos son verificados inicialmente por una universidad contratada por la
+                                    CNSC. No confíes en que el SIMO te dice "Requisitos Cumplidos" en el semáforo; eso
+                                    es solo una guía visual, no la palabra definitiva.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <!-- Checklist -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-blue-700 mb-4 flex items-center gap-2">
+                        <i class="fas fa-clipboard-list text-blue-500"></i> Checklist SIMO Imbatible
+                    </h4>
+                    <div class="space-y-3 text-sm">
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-blue-600 rounded">
+                            <span>Correo personal permanente habilitado</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-blue-600 rounded">
+                            <span>PDFs de menos de 2MB legibles</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-blue-600 rounded">
+                            <span>Verificar afinidad de Título con OPEC</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-blue-600 rounded">
+                            <span>Pago de PIN por PSE confirmado</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-blue-600 rounded">
+                            <span>Botón "Confirmar Empleo" cliqueado</span>
+                        </label>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="block bg-gradient-to-r from-purple-600 to-purple-700 text-white p-4 rounded-xl text-center hover-lift font-semibold mb-3">
+                        <i class="fas fa-robot text-2xl mb-1 block"></i>
+                        IA Especializada
+                    </a>
+
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl text-center hover-lift font-semibold">
+                        <i class="fab fa-whatsapp text-2xl mb-1 block"></i>
+                        ¡Hacer Simulacro!
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="etapas_proceso.html" class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <i class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">Etapas del
+                        Proceso</span></div>
+            </a>
+            <span class="text-gray-400 text-sm">3 de 15</span>
+            <a href="tipos_cargos.html" class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">Tipos de Cargos</span></div>
+                <i class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! 👋 ¿Tienes problemas con el SIMO? Recuerda que un error técnico puede
+                costarte la plaza. ¡Practica cómo responder casos del concurso con nuestro simulacro o consulta con la
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="underline font-bold">IA Especializada</a>!</div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Escribe tu pregunta..." class="chat-input">
+                <button type="submit" class="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competencias Ciudadanas: Docente como Ciudadano | Portal CNSC</title>
+    <meta name="description"
+        content="Domina las competencias ciudadanas para el concurso docente. Constitución Política, derechos humanos, convivencia y paz en el aula. Supera el examen con éxito.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 60%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fas fa-robot"></i> IA Especializada
+                </a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fab fa-whatsapp"></i> Simulacro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">Competencias Ciudadanas</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-yellow-500 via-yellow-600 to-amber-700 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm">
+                    <i class="fas fa-balance-scale mr-2"></i>Módulo 9 de 15
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Competencias Ciudadanas</h2>
+                <p class="text-xl text-yellow-100 max-w-3xl leading-relaxed">
+                    Un docente es un <strong>referente ético y social</strong>. Esta prueba evalúa tu capacidad para
+                    aplicar la Constitución y los Derechos Humanos a la convivencia escolar. ¿Eres capaz de resolver un
+                    conflicto complejo protegiendo siempre el interés superior del menor?
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span class="text-2xl font-bold">25
+                            pts</span><span class="text-sm block">Peso directo</span></div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">Paz</span><span class="text-sm block">Eje central</span></div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale">
+                        <i class="fas fa-robot"></i> Consultar IA Especializada
+                    </a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Quiero%20entrenar%20Ciudadanas%20con%20el%20simulacro"
+                    class="simulacro-btn">
+                    <i class="fas fa-play-circle"></i> ¡Asegura tu Puntuación con el Simulacro!
+                </a>
+            </div>
+        </section>
+
+        <!-- Persuasive Alert -->
+        <div
+            class="bg-gradient-to-r from-yellow-50 to-orange-50 border-l-4 border-yellow-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-yellow-500 text-white p-3 rounded-full shrink-0"><i class="fas fa-gavel text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-yellow-800 text-lg mb-2">⚖️ El Examen no quiere tu opinión, quiere la Ley
+                    </h3>
+                    <p class="text-yellow-700 leading-relaxed">En Ciudadanas, el mayor pecado es responder "lo que uno
+                        cree que es justo". En el concurso docente, lo justo es lo que dice la <strong>Constitución de
+                            1991</strong> y la <strong>Ley 1620</strong>. Las preguntas te tentarán con opciones
+                        emocionales, pero la respuesta correcta siempre será la institucional. <strong>¿Sabes distinguir
+                            entre justicia y derecho?</strong> El simulacro te entrena para no caer en el populismo
+                        pedagógico.</p>
+                    <a href="https://wa.me/573124114522"
+                        class="inline-block mt-3 text-yellow-800 font-semibold hover:text-yellow-900 border-b-2 border-yellow-200">Aprende
+                        a responder como un juez constitucional →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift">
+                <img src="https://images.unsplash.com/photo-1541872703-74c5e443d1f5?w=600&q=80"
+                    alt="Constitución Política">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">📜 Constitución de 1991</p>
+                    <p class="text-white/80 text-sm">Derechos fundamentales y mecanismos de protección</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&q=80"
+                    alt="Convivencia Escolar">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🤝 Convivencia y Paz</p>
+                    <p class="text-white/80 text-sm">Ley 1620 y Cátedra de la Paz</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift">
+                <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?w=600&q=80" alt="Participación">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🗳️ Participación Democrática</p>
+                    <p class="text-white/80 text-sm">Gobierno escolar y pluralidad</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- Estructura de la Prueba Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-yellow-700 mb-6 flex items-center gap-3">
+                        <span class="bg-yellow-100 p-3 rounded-xl"><i class="fas fa-columns"></i></span>
+                        Los 4 Componentes que evalúa el ICFES/CNSC
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            No es solo saberse de memoria los artículos. Es saber <strong>vivirlos en el aula</strong>.
+                        </p>
+
+                        <div class="space-y-4 my-6">
+                            <div
+                                class="p-5 bg-blue-50 rounded-xl border-l-4 border-blue-500 shadow-sm hover-lift transition">
+                                <h4 class="font-bold text-blue-800">1. Conocimientos (La base)</h4>
+                                <p class="text-sm">Derechos fundamentales, ramas del poder público, deberes ciudadanos.
+                                    Si no sabes qué es una Tutela, ya vas perdiendo.</p>
+                            </div>
+                            <div
+                                class="p-5 bg-green-50 rounded-xl border-l-4 border-green-500 shadow-sm hover-lift transition">
+                                <h4 class="font-bold text-green-800">2. Valoración de Argumentos</h4>
+                                <p class="text-sm">Analizar prejuicios, argumentos a favor/contra y buscar la validez
+                                    lógica de un discurso político o social.</p>
+                            </div>
+                            <div
+                                class="p-5 bg-orange-50 rounded-xl border-l-4 border-orange-500 shadow-sm hover-lift transition">
+                                <h4 class="font-bold text-orange-800">3. Multiperspectivismo</h4>
+                                <p class="text-sm">¿Puedes ponerte en los zapatos de un padre disgustado, un alumno
+                                    rebelde y un rector estricto al mismo tiempo? Aquí se gana con empatía legal.</p>
+                            </div>
+                            <div
+                                class="p-5 bg-purple-50 rounded-xl border-l-4 border-purple-500 shadow-sm hover-lift transition">
+                                <h4 class="font-bold text-purple-800">4. Pensamiento Sistémico</h4>
+                                <p class="text-sm">Entender que una decisión en el salón afecta al barrio, a la familia
+                                    y a la sociedad entera.</p>
+                            </div>
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            <strong>🎯 Persuasión:</strong> El examen te presentará dilemas éticos donde <strong>todas
+                                las respuestas parecen buenas</strong>. Solo una es la respuesta "Constitucionalmente
+                            Correcta". Nuestro simulacro te ayuda a desarrollar ese "ojo de halcón" para no fallar por
+                            un pelo.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Convivencia Escolar y Ley 1620 -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-amber-700 mb-6 flex items-center gap-3">
+                        <span class="bg-amber-100 p-3 rounded-xl"><i class="fas fa-hand-holding-heart"></i></span>
+                        Convivencia Escolar: Tu Escudo Legal
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            La <strong>Ley 1620 de 2013</strong> no es opcional. Es el marco de protección para tus
+                            alumnos y para ti como docente. En el examen, los casos sobre acoso escolar (bullying) son
+                            una fija.
+                        </p>
+                        <div class="bg-yellow-50 p-6 rounded-xl border border-yellow-200 my-6">
+                            <h4 class="font-bold text-yellow-800 mb-3">La Ruta de Atención Integral:</h4>
+                            <ol class="space-y-3">
+                                <li><strong>1. Promoción:</strong> Crear clima de respeto antes de que pase algo.</li>
+                                <li><strong>2. Prevención:</strong> Identificar riesgos potenciales en el grupo.</li>
+                                <li><strong>3. Atención:</strong> Intervención inmediata cuando hay un caso (Situaciones
+                                    I, II y III).</li>
+                                <li><strong>4. Seguimiento:</strong> No basta con apagar el incendio, hay que vigilar el
+                                    rescoldo.</li>
+                            </ol>
+                        </div>
+                        <div class="bg-red-600 text-white p-6 rounded-xl shadow-lg">
+                            <h4 class="font-bold mb-2"><i class="fas fa-shield-alt mr-2"></i>El Debido Proceso Docente
+                            </h4>
+                            <p class="text-sm">Si una pregunta te ofrece "expulsar inmediatamente al alumno sin
+                                escucharlo", es una trampa. El <strong>Debido Proceso</strong> es un derecho fundamental
+                                innegociable. Si lo ignoras en la respuesta, el sistema te ignorará en el nombramiento.
+                                ¿Quieres el listado de "Respuestas Prohibidas"? Pregunta a nuestra IA Especializada.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CTA Section Central -->
+                <article
+                    class="bg-gradient-to-r from-yellow-600 via-orange-600 to-amber-800 rounded-2xl shadow-xl p-8 text-white animate-fade-in-up">
+                    <div class="text-center">
+                        <i class="fas fa-flag text-6xl mb-4 opacity-80"></i>
+                        <h3 class="text-3xl font-extrabold mb-4">¿Preparado para ser el Docente del Futuro?</h3>
+                        <p class="text-lg text-yellow-100 mb-6 max-w-2xl mx-auto">
+                            Las sociedades cambian y los exámenes también. Asegura hoy tus 25 puntos en Competencias
+                            Ciudadanas entrenando con casos actualizados de <strong>Justicia Escolar y
+                                Pluralidad</strong>.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://wa.me/573124114522?text=Quiero%20el%20simulacro%20de%20competencias%20ciudadanas"
+                                class="bg-white text-yellow-700 px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fab fa-whatsapp text-2xl"></i> Quiero el Simulacro de Ciudadanas
+                            </a>
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 border-2 border-white/30">
+                                <i class="fas fa-robot text-xl"></i> Hablar con la IA
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <!-- Data Card -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-amber-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-layer-group text-yellow-500"></i> Niveles de Situaciones (1620)
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="p-3 bg-green-50 rounded-lg">
+                            <div class="flex justify-between mb-1 text-[10px] uppercase font-bold text-green-700">
+                                <span>Situaciones Tipo I</span><span>Conflictos comunes</span></div>
+                            <p class="text-[9px] text-green-600 mt-1">Manejo pedagógico por el docente de aula.</p>
+                        </div>
+                        <div class="p-3 bg-orange-50 rounded-lg">
+                            <div class="flex justify-between mb-1 text-[10px] uppercase font-bold text-orange-700">
+                                <span>Situaciones Tipo II</span><span>Acoso escolar</span></div>
+                            <p class="text-[9px] text-orange-600 mt-1">Requieren comité de convivencia escolar.</p>
+                        </div>
+                        <div class="p-3 bg-red-50 rounded-lg">
+                            <div class="flex justify-between mb-1 text-[10px] uppercase font-bold text-red-700">
+                                <span>Situaciones Tipo III</span><span>Presunción de delito</span></div>
+                            <p class="text-[9px] text-red-600 mt-1">Aviso inmediato a Policía y Fiscalía.</p>
+                        </div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="block bg-gradient-to-r from-purple-600 to-purple-700 text-white p-4 rounded-xl text-center hover-lift font-semibold mb-3">
+                        <i class="fas fa-robot text-2xl mb-1 block"></i>
+                        IA Especializada
+                    </a>
+
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl text-center hover-lift font-semibold shadow-lg">
+                        <i class="fab fa-whatsapp text-2xl mb-1 block"></i>
+                        ¡Hacer Simulacro!
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="competencias_pedagogicas.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <i class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">Competencias
+                        Pedagógicas</span></div>
+            </a>
+            <span class="text-gray-400 text-sm">9 de 15</span>
+            <a href="prueba_psicotecnica.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">Prueba Psicotécnica</span></div>
+                <i class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! ⚖️ ¿Tienes dudas sobre la Ley 1620 o la Ruta de Atención Integral?
+                ¡Normal! Practica casos reales con nuestro simulacro o deja que la <a
+                    href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="underline font-bold">IA Especializada</a> te lo explique de forma sencilla.</div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Escribe tu pregunta..." class="chat-input">
+                <button type="submit" class="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+</body>
+
+</html>

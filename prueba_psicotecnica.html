@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Psicotécnica: Tu Perfil Profesional | Portal CNSC</title>
+    <meta name="description"
+        content="Domina la prueba psicotécnica del concurso docente. Liderazgo, ética, trabajo en equipo y estabilidad emocional. Prepárate para el perfil que la CNSC busca.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 66.67%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fas fa-robot"></i> IA Especializada
+                </a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fab fa-whatsapp"></i> Simulacro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">Prueba Psicotécnica</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-purple-600 via-indigo-700 to-blue-900 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm">
+                    <i class="fas fa-user-check mr-2"></i>Módulo 10 de 15
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Prueba Psicotécnica: La Radiografía
+                    del Docente</h2>
+                <p class="text-xl text-purple-100 max-w-3xl leading-relaxed">
+                    No es un examen de "buenas personas", es un examen de <strong>competencias conductuales</strong>. La
+                    CNSC quiere saber cómo reaccionas bajo presión, si eres líder o seguidor, y si tus valores están
+                    alineados con el servicio público. ¿Tu personalidad es apta para el Estado?
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span class="text-2xl font-bold">15
+                            pts</span><span class="text-sm block">Peso directo</span></div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">SÍ</span><span class="text-sm block">Es clasificatoria</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale">
+                        <i class="fas fa-robot"></i> Consultar IA Especializada
+                    </a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Quiero%20conocer%20mi%20perfil%20psicotecnico%20con%20el%20simulacro"
+                    class="simulacro-btn">
+                    <i class="fas fa-play-circle"></i> ¡Descubre tu Perfil con el Simulacro!
+                </a>
+            </div>
+        </section>
+
+        <!-- Persuasive Alert -->
+        <div
+            class="bg-gradient-to-r from-purple-50 to-blue-50 border-l-4 border-purple-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-purple-500 text-white p-3 rounded-full shrink-0"><i class="fas fa-eye text-xl"></i></div>
+                <div>
+                    <h3 class="font-bold text-purple-800 text-lg mb-2">👁️ El Peligro de "Responder lo Políticamente
+                        Correcto"</h3>
+                    <p class="text-purple-700 leading-relaxed">Las pruebas psicotécnicas tienen <strong>escalas de
+                            mentira o deseabilidad social</strong>. Si intentas parecer un "santo" respondiendo que
+                        nunca te enojas o que siempre eres perfecto, el sistema detectará incoherencia y te restará
+                        puntos. El truco no es mentir, sino entender qué competencia te están evaluando y responder con
+                        <strong>coherencia profesional</strong>. ¿Quieres aprender a no invalidar tu propio examen?
+                        Entra al simulacro y conoce tu nivel de sinceridad algorítmica.</p>
+                    <a href="https://wa.me/573124114522"
+                        class="inline-block mt-3 text-purple-800 font-semibold hover:text-purple-900 border-b-2 border-purple-200">Prueba
+                        tu nivel de coherencia profesional aquí →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" alt="Liderazgo">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">👑 Liderazgo Pedagógico</p>
+                    <p class="text-white/80 text-sm">Toma de decisiones y guía grupal</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="Trabajo en Equipo">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🤝 Trabajo Colaborativo</p>
+                    <p class="text-white/80 text-sm">Sinergia con colegas y comunidad</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift">
+                <img src="https://images.unsplash.com/photo-1454165833767-027508996bae?w=600&q=80"
+                    alt="Ética Profesional">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">⚖️ Ética y Valores</p>
+                    <p class="text-white/80 text-sm">Compromiso con el servicio público</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- Competencias Evaluadas Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-purple-700 mb-6 flex items-center gap-3">
+                        <span class="bg-purple-100 p-3 rounded-xl"><i class="fas fa-list-check"></i></span>
+                        Las 5 Dimensiones del Docente Ideal
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            No te evalúan como a cualquier empleado. Te evalúan como a alguien que tiene el
+                            <strong>futuro del país en sus manos</strong>.
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                            <div class="p-5 bg-purple-50 rounded-xl border-l-4 border-purple-400">
+                                <h4 class="font-bold text-purple-800">1. Orientación al Logro</h4>
+                                <p class="text-sm">¿Te conformas con lo mínimo o buscas que tus alumnos siempre den más?
+                                    Se mide tu persistencia y enfoque en resultados educativos.</p>
+                            </div>
+                            <div class="p-5 bg-blue-50 rounded-xl border-l-4 border-blue-400">
+                                <h4 class="font-bold text-blue-800">2. Sensibilidad Social</h4>
+                                <p class="text-sm">¿Cómo reaccionas ante la vulnerabilidad de un alumno? Empatía real
+                                    vs. indiferencia burocrática.</p>
+                            </div>
+                            <div class="p-5 bg-indigo-50 rounded-xl border-l-4 border-indigo-400">
+                                <h4 class="font-bold text-indigo-800">3. Negociación y Conflictos</h4>
+                                <p class="text-sm">Capacidad de mediar entre padres de familia y directivos sin perder
+                                    la calma ni la autoridad.</p>
+                            </div>
+                            <div class="p-5 bg-cyan-50 rounded-xl border-l-4 border-cyan-400">
+                                <h4 class="font-bold text-cyan-800">4. Comunicación Asertiva</h4>
+                                <p class="text-sm">Saber decir las verdades difíciles con palabras constructivas. Clave
+                                    en reuniones de entregas de notas.</p>
+                            </div>
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            <strong>🎯 Persuasión:</strong> Muchos docentes creen que esta es la prueba "más fácil" y
+                            por eso no la estudian. Error fatal. Estos 15 puntos son los que definen si quedas de
+                            primero en la lista de elegibles o de último. El simulacro te enseña a <strong>perfilarte
+                                estratégicamente</strong>.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- El Formato de la Pregunta Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-indigo-700 mb-6 flex items-center gap-3">
+                        <span class="bg-indigo-100 p-3 rounded-xl"><i class="fas fa-question-circle"></i></span>
+                        Situaciones de Juicio Situacional (SJT)
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            Las preguntas no son "¿Eres responsable?". Las preguntas son: "Un compañero llega tarde
+                            siempre, afectando tu clase. Usted: A. Lo acusa con el rector. B. Habla con él en privado.
+                            C. Hace lo mismo para no ser el único tonto. D. Lo ignora".
+                        </p>
+                        <div class="bg-indigo-600 text-white p-6 rounded-xl shadow-lg my-6">
+                            <h4 class="font-bold mb-2"><i class="fas fa-lightbulb mr-2"></i>El Algoritmo de Respuesta
+                            </h4>
+                            <p class="text-sm">Siempre elige la opción que demuestre <strong>Proactividad, Conciliación
+                                    y Cumplimiento de la norma</strong>. Evita las respuestas pasivas (no hacer nada) o
+                                las agresivas (confrontar sin diálogo). Nuestra IA Especializada puede analizar por ti
+                                docenas de estos casos para que automatices la respuesta correcta.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CTA Section Central -->
+                <article
+                    class="bg-gradient-to-r from-purple-700 via-indigo-700 to-blue-900 rounded-2xl shadow-xl p-8 text-white animate-fade-in-up">
+                    <div class="text-center">
+                        <i class="fas fa-brain text-6xl mb-4 opacity-80"></i>
+                        <h3 class="text-3xl font-extrabold mb-4">¿Sabes qué proyectas ante la CNSC?</h3>
+                        <p class="text-lg text-purple-100 mb-6 max-w-2xl mx-auto">
+                            No dejes que tu perfil psicológico sea un misterio para ti. Entrena con nuestro
+                            <strong>Simulador Psicotécnico de Alta Precisión</strong> y recibe un diagnóstico inmediato
+                            de tus competencias.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://wa.me/573124114522?text=Quiero%20mi%20perfil%20psicotecnico%20profesional"
+                                class="bg-white text-purple-700 px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fab fa-whatsapp text-2xl"></i> Quiero mi Diagnóstico Psicotécnico
+                            </a>
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 border-2 border-white/30">
+                                <i class="fas fa-robot text-xl"></i> Consultar a la IA
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <!-- Data Card -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-indigo-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-puzzle-piece text-purple-500"></i> ¿Qué miden más?
+                    </h4>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1 text-xs"><span class="font-bold">Valores
+                                    Éticos</span><span>Muy Alto</span></div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-red-500 h-2 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-xs"><span
+                                    class="font-bold">Liderazgo</span><span>Alto</span></div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-orange-500 h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1 text-xs"><span
+                                    class="font-bold">Paciencia</span><span>Media</span></div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-yellow-500 h-2 rounded-full" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="block bg-gradient-to-r from-purple-600 to-purple-700 text-white p-4 rounded-xl text-center hover-lift font-semibold mb-3">
+                        <i class="fas fa-robot text-2xl mb-1 block"></i>
+                        IA Especializada
+                    </a>
+
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl text-center hover-lift font-semibold shadow-lg">
+                        <i class="fab fa-whatsapp text-2xl mb-1 block"></i>
+                        ¡Hacer Simulacro!
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="competencias_ciudadanas.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <i class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">Competencias
+                        Ciudadanas</span></div>
+            </a>
+            <span class="text-gray-400 text-sm">10 de 15</span>
+            <a href="valoracion_antecedentes.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">Valoración de Antecedentes</span></div>
+                <i class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! 🧠 ¿Te preocupa responder con sinceridad o estrategia en la
+                psicotécnica? ¡Te ayudamos con ambas! Practica con nuestro simulacro o deja que la <a
+                    href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="underline font-bold">IA Especializada</a> analice tus respuestas.</div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Escribe tu pregunta..." class="chat-input">
+                <button type="submit" class="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+</body>
+
+</html>

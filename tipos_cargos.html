@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Cargos y Vacantes | Portal CNSC</title>
+    <meta name="description"
+        content="Descubre las categorías de cargos en el concurso docente: Docentes de Aula, Directivos Docentes, Rurales y No Rurales. Elige estratégicamente tu futuro.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 26.67%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fas fa-robot"></i> IA Especializada
+                </a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fab fa-whatsapp"></i> Simulacro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">Tipos de Cargos</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-emerald-600 via-green-700 to-teal-800 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm">
+                    <i class="fas fa-briefcase mr-2"></i>Módulo 4 de 15
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Tipos de Cargos y Categorías</h2>
+                <p class="text-xl text-emerald-100 max-w-3xl leading-relaxed">
+                    Elegir el cargo correcto no es solo cuestión de perfil, es una <strong>decisión estratégica de
+                        vida</strong>. ¿Sabías que los requisitos y las pruebas cambian radicalmente entre un cargo
+                    Rural y uno No Rural? Elige con inteligencia para maximizar tus probabilidades de éxito.
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">40k+</span><span class="text-sm block">Vacantes ofertadas</span>
+                    </div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">2</span><span class="text-sm block">Zonas (Rural/Urbana)</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale">
+                        <i class="fas fa-robot"></i> Consultar IA Especializada
+                    </a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Quiero%20información%20del%20simulacro%20según%20mi%20tipo%20de%20cargo"
+                    class="simulacro-btn">
+                    <i class="fas fa-play-circle"></i> ¡Evalúa tu Perfil con el Simulacro!
+                </a>
+            </div>
+        </section>
+
+        <!-- Persuasive Alert -->
+        <div
+            class="bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-green-500 text-white p-3 rounded-full shrink-0"><i
+                        class="fas fa-exclamation-circle text-xl"></i></div>
+                <div>
+                    <h3 class="font-bold text-green-800 text-lg mb-2">💡 La paradoja de la elección en el concurso</h3>
+                    <p class="text-green-700 leading-relaxed">Muchos aspirantes se lanzan a los cargos urbanos (No
+                        Rurales) donde la competencia es feroz y los promedios de aprobación son altísimos. <strong>Los
+                            cargos Rurales ofrecen oportunidades de oro</strong> con requisitos a veces más flexibles y
+                        bonificaciones salariales por zona difícil acceso. ¿Has analizado realmente dónde tienes más
+                        posibilidades de ganar? No dejes que la comodidad te quite la estabilidad.</p>
+                    <a href="https://wa.me/573124114522"
+                        class="inline-block mt-3 text-green-800 font-semibold hover:text-green-900 border-b-2 border-green-200">Pregunta
+                        por las vacantes con menos competencia →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift">
+                <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=80"
+                    alt="Docente de Aula">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">👩‍🏫 Docente de Aula</p>
+                    <p class="text-white/80 text-sm">Primaria, Secundaria y Media</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=600&q=80"
+                    alt="Directivo Docente">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">👔 Directivos Docentes</p>
+                    <p class="text-white/80 text-sm">Rectores, Coordinadores y Directores</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift">
+                <img src="https://images.unsplash.com/photo-1542435503-956c469947f6?w=600&q=80" alt="Zonas Rurales">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🏞️ Concurso Rural</p>
+                    <p class="text-white/80 text-sm">Zonas priorizadas y post-conflicto</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- Clasificación Principal Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-green-700 mb-6 flex items-center gap-3">
+                        <span class="bg-green-100 p-3 rounded-xl"><i class="fas fa-sitemap"></i></span>
+                        La Gran División: ¿Docente o Directivo?
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            El sistema público educativo colombiano divide los cargos en dos grandes ramas. Cada una
+                            tiene su propio manual de funciones y, lo más importante, <strong>un examen
+                                diferente</strong>. Si te preparas para el cargo equivocado, estarás perdiendo el
+                            tiempo.
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+                            <div class="bg-emerald-50 p-6 rounded-xl border-l-4 border-emerald-500 shadow-sm">
+                                <h4 class="font-bold text-emerald-800 mb-2">🍎 Docentes de Aula</h4>
+                                <p class="text-sm mb-4">Su función principal es el proceso directo de
+                                    enseñanza-aprendizaje con los estudiantes. Incluye:</p>
+                                <ul class="text-xs space-y-2">
+                                    <li>• <strong>Docentes de Primaria:</strong> Todos los grados (1-5).</li>
+                                    <li>• <strong>Docentes de Área:</strong> Matemáticas, Inglés, etc.</li>
+                                    <li>• <strong>Docentes Orientadores:</strong> Apoyo psicológico.</li>
+                                </ul>
+                            </div>
+                            <div class="bg-indigo-50 p-6 rounded-xl border-l-4 border-indigo-500 shadow-sm">
+                                <h4 class="font-bold text-indigo-800 mb-2">📐 Directivos Docentes</h4>
+                                <p class="text-sm mb-4">Encargados de la dirección, planeación, coordinación y
+                                    administración de los colegios.</p>
+                                <ul class="text-xs space-y-2">
+                                    <li>• <strong>Rectores:</strong> Máxima autoridad administrativa.</li>
+                                    <li>• <strong>Coordinadores:</strong> Gestión académica y convivencia.</li>
+                                    <li>• <strong>Directores Rurales:</strong> Liderazgo en sedes aisladas.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            <strong>⚠️ Persuasión:</strong> Los exámenes para Directivos incluyen una carga
+                            administrativa y de liderazgo mucho mayor. Si aspiras a un cargo directivo, ver el material
+                            de docentes de aula solo te servirá en un 40%. Nuestro simulacro diferencia estas rutas para
+                            que no estudies temas irrelevantes.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Rural vs No Rural: La Decisión Crítica -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-teal-700 mb-6 flex items-center gap-3">
+                        <span class="bg-teal-100 p-3 rounded-xl"><i class="fas fa-map-marked-alt"></i></span>
+                        Rural vs. No Rural: Donde se definen los ganadores
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            Esta es quizá la distinción más importante de las últimas convocatorias. El gobierno
+                            nacional ha creado una distinción clara para incentivar la educación en las zonas más
+                            apartadas del país.
+                        </p>
+
+                        <div class="overflow-x-auto my-6">
+                            <table class="w-full text-sm border-collapse rounded-xl overflow-hidden">
+                                <thead class="bg-gradient-to-r from-teal-600 to-teal-700 text-white">
+                                    <tr>
+                                        <th class="p-4 text-left">Característica</th>
+                                        <th class="p-4 text-left">Concurso Rural</th>
+                                        <th class="p-4 text-left">Concurso No Rural (Urbano)</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y bg-white">
+                                    <tr>
+                                        <td class="p-4 font-bold text-gray-800">Enfoque de la Prueba</td>
+                                        <td class="p-4">Situaciones de contexto rural, post-conflicto y multiaula.</td>
+                                        <td class="p-4">Contextos urbanos, alta tecnología y diversidad cultural.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-4 font-bold text-gray-800">Valoración Antecedentes</td>
+                                        <td class="p-4">Puntúa alto la experiencia en zonas apartadas.</td>
+                                        <td class="p-4">Puntúa alto los posgrados y doctorados.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="p-4 font-bold text-gray-800">Sueldo y Beneficios</td>
+                                        <td class="p-4">Bonificación de zona difícil acceso (+15%).</td>
+                                        <td class="p-4">Sueldo base de escalafón.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="bg-teal-50 p-6 rounded-xl border border-teal-200">
+                            <h4 class="font-bold text-teal-800 mb-3">🎯 El Secreto para ganar tu plaza:</h4>
+                            <p class="text-sm">Si eres un profesional recién graduado o con pocos posgrados, el
+                                <strong>Concurso Rural</strong> suele ser tu mejor opción. Hay menos competencia por
+                                plaza y las preguntas suelen ser más orientadas a la práctica que a la teoría pura.
+                                ¿Quieres saber si tu perfil es más competitivo en Rural o No Rural? Consultar a nuestra
+                                IA Especializada te aclarará el panorama en segundos.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Especialidades Docentes Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-institutional mb-6 flex items-center gap-3">
+                        <span class="bg-blue-100 p-3 rounded-xl"><i class="fas fa-tags"></i></span>
+                        Especialidades: ¿Para qué área eres apto?
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            No todos los licenciados pueden presentarse a todas las áreas. El <strong>Manual de
+                                Funciones y Requisitos</strong> define exactamente qué títulos habilitan para qué áreas.
+                            Esto es lo que la CNSC llama "Afinidad de Títulos".
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="p-4 bg-gray-50 rounded-xl text-center hover-scale transition">
+                                <div class="text-2xl mb-2">🧱</div>
+                                <h5 class="font-bold text-blue-700">Técnicas</h5>
+                                <p class="text-xs">Sistemas, Agropecuaria, Electricidad.</p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-xl text-center hover-scale transition">
+                                <div class="text-2xl mb-2">🎨</div>
+                                <h5 class="font-bold text-blue-700">Artísticas</h5>
+                                <p class="text-xs">Música, Artes Plásticas, Danza.</p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-xl text-center hover-scale transition">
+                                <div class="text-2xl mb-2">🏃</div>
+                                <h5 class="font-bold text-blue-700">Físicas</h5>
+                                <p class="text-xs">Educación Física, Recreación y Deportes.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-red-50 border-l-4 border-red-500 p-6 rounded-r-xl my-6">
+                            <p class="text-red-800 font-bold mb-2"><i
+                                    class="fas fa-exclamation-triangle mr-2"></i>¡CUIDADO! El error del Profesional No
+                                Licenciado</p>
+                            <p class="text-sm">Si eres Ingeniero, Abogado, Economista o tienes otro título profesional,
+                                PUEDES ser docente, pero solo en áreas específicas y bajo ciertas condiciones (Decreto
+                                1278). No te inscribas a ciegas. Si fallas en esto, el SIMO te dejará por fuera antes
+                                del examen.</p>
+                            <a href="https://wa.me/573124114522"
+                                class="text-red-700 underline font-semibold text-sm">Verifica tu título con nosotros
+                                aquí →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CTA Section Central -->
+                <article
+                    class="bg-gradient-to-r from-green-500 via-green-600 to-teal-600 rounded-2xl shadow-xl p-8 text-white animate-fade-in-up">
+                    <div class="text-center">
+                        <i class="fas fa-star text-6xl mb-4 opacity-80"></i>
+                        <h3 class="text-3xl font-extrabold mb-4">¿Ya sabes qué cargo vas a ganar?</h3>
+                        <p class="text-lg text-green-100 mb-6 max-w-2xl mx-auto">
+                            No importa si eliges Matemáticas en Bogotá o Primaria Rural en el Guaviare. La clave es la
+                            <strong>preparación específica</strong>. Nuestro simulacro se adapta a tu perfil para que
+                            practiques las preguntas que VERDADERAMENTE te saldrán el día del examen.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://wa.me/573124114522?text=Quiero%20el%20simulacro%20personalizado%20para%20mi%20área"
+                                class="bg-white text-green-700 px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2">
+                                <i class="fab fa-whatsapp text-2xl"></i> Solicitar Simulacro por Área
+                            </a>
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 border-2 border-white/30">
+                                <i class="fas fa-robot text-xl"></i> Preguntar a la IA
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <!-- Data Card -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-institutional mb-4 flex items-center gap-2">
+                        <i class="fas fa-chart-bar text-green-500"></i> Competencia Estimada
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-red-50 rounded-xl">
+                            <div class="flex justify-between mb-1"><span class="text-xs font-bold text-red-700">No Rural
+                                    (Urbano)</span><span class="text-xs font-bold text-red-700">ALTA</span></div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-red-500 h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                            <p class="text-[10px] text-gray-500 mt-1">Promedio: 150 aspirantes por plaza</p>
+                        </div>
+                        <div class="p-4 bg-green-50 rounded-xl">
+                            <div class="flex justify-between mb-1"><span
+                                    class="text-xs font-bold text-green-700">Rural</span><span
+                                    class="text-xs font-bold text-green-700">MEDIA/BAJA</span></div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-green-500 h-2 rounded-full" style="width: 40%"></div>
+                            </div>
+                            <p class="text-[10px] text-gray-500 mt-1">Promedio: 25 aspirantes por plaza</p>
+                        </div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="block bg-gradient-to-r from-purple-600 to-purple-700 text-white p-4 rounded-xl text-center hover-lift font-semibold mb-3">
+                        <i class="fas fa-robot text-2xl mb-1 block"></i>
+                        IA Especializada
+                        <span class="block text-xs text-purple-200 mt-1">¿Qué cargo me conviene más?</span>
+                    </a>
+
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl text-center hover-lift font-semibold">
+                        <i class="fab fa-whatsapp text-2xl mb-1 block"></i>
+                        ¡Hacer Simulacro!
+                        <span class="block text-xs text-green-200 mt-1">Asegura tu puntaje</span>
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="el_simo.html" class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <i class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">El SIMO</span>
+                </div>
+            </a>
+            <span class="text-gray-400 text-sm">4 de 15</span>
+            <a href="manual_funciones.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">Manual de Funciones</span></div>
+                <i class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! 🍎 ¿Sabes que elegir entre Rural y No Rural puede ser la diferencia
+                entre pasar o no? ¡Practica situaciones reales con nuestro simulacro o pregunta a la <a
+                    href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="underline font-bold">IA Especializada</a>!</div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Escribe tu pregunta..." class="chat-input">
+                <button type="submit" class="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+</body>
+
+</html>

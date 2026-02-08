@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legislación e Inclusión: Educación para Todos | Portal CNSC</title>
+    <meta name="description"
+        content="Domina la normativa de inclusión en el concurso docente. Decreto 1421, PIAR, DUA y atención a la diversidad. Asegura tu plaza con conocimiento legal.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 93.33%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fas fa-robot"></i> IA Especializada
+                </a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fab fa-whatsapp"></i> Simulacro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">Legislación e Inclusión</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-cyan-600 via-teal-700 to-emerald-800 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm">
+                    <i class="fas fa-wheelchair mr-2"></i>Módulo 14 de 15
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Inclusión: El Deber del Docente
+                    Moderno</h2>
+                <p class="text-xl text-cyan-100 max-w-3xl leading-relaxed">
+                    La inclusión no es una opción, es un <strong>mandato constitucional y legal</strong>. El Concurso
+                    Docente evalúa rigurosamente tu capacidad para atender la diversidad en el aula según el
+                    <strong>Decreto 1421 de 2017</strong>. ¿Estás preparado para que ningún niño se quede atrás bajo tu
+                    tutela?
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">1421</span><span class="text-sm block">Decreto Clave</span></div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">PIAR</span><span class="text-sm block">Herramienta</span></div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale">
+                        <i class="fas fa-robot"></i> Consultar IA Especializada
+                    </a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Quiero%20aprender%20sobre%20inclusion%20y%20PIAR%20para%20el%20examen"
+                    class="simulacro-btn">
+                    <i class="fas fa-play-circle"></i> ¡Asegura tu Inclusión con el Simulacro!
+                </a>
+            </div>
+        </section>
+
+        <!-- Persuasive Alert -->
+        <div
+            class="bg-gradient-to-r from-cyan-50 to-teal-50 border-l-4 border-cyan-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-cyan-500 text-white p-3 rounded-full shrink-0"><i
+                        class="fas fa-universal-access text-xl"></i></div>
+                <div>
+                    <h3 class="font-bold text-cyan-800 text-lg mb-2">🌍 ¿Inclusión de papel o inclusión real?</h3>
+                    <p class="text-cyan-700 leading-relaxed">Muchos aspirantes creen que la inclusión es "tenerle
+                        paciencia" al alumno con discapacidad. ¡Error! El examen evaluará si conoces los <strong>ajustes
+                            razonables</strong>, si sabes diseñar un <strong>DUA (Diseño Universal para el
+                            Aprendizaje)</strong> y si entiendes las responsabilidades legales que tienes hacia las
+                        poblaciones vulnerables. <strong>Un error aquí no solo te quita puntos, te puede traer problemas
+                            legales a futuro.</strong> No juegues con la diversidad.</p>
+                    <a href="https://wa.me/573124114522"
+                        class="inline-block mt-3 text-cyan-800 font-semibold hover:text-cyan-900 border-b-2 border-cyan-200">¿Quieres
+                        saber cómo se diseña un PIAR ganador? Entra al simulacro →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift">
+                <img src="https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?w=600&q=80" alt="Diseño Universal">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🧬 DUA</p>
+                    <p class="text-white/80 text-sm">Diseño Universal para el Aprendizaje</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift">
+                <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600&q=80" alt="Diversidad">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🌈 Atención a la Diversidad</p>
+                    <p class="text-white/80 text-sm">Enfoque diferencial y etnoeducación</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift">
+                <img src="https://images.unsplash.com/photo-1518331647614-7a1f04cd34cf?w=600&q=80"
+                    alt="Legislación Inclusión">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">⚖️ Marco Normativo</p>
+                    <p class="text-white/80 text-sm">Decretos y leyes de protección</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- El Decreto 1421 Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-cyan-700 mb-6 flex items-center gap-3">
+                        <span class="bg-cyan-100 p-3 rounded-xl"><i class="fas fa-book-medical"></i></span>
+                        Decreto 1421 de 2017: La Biblia de la Inclusión
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            Este decreto reglamenta la atención educativa a la <strong>población con
+                                discapacidad</strong> en el marco de la educación inclusiva. Es una de las fijas en el
+                            examen de pedagogía y ciudadanas.
+                        </p>
+
+                        <div class="space-y-4 my-6">
+                            <div class="p-5 bg-cyan-50 rounded-xl border-l-4 border-cyan-500 shadow-sm">
+                                <h4 class="font-bold text-cyan-800">Concepto de Inclusión</h4>
+                                <p class="text-sm">No es integrar (meter al niño al salón), es incluir (hacer que el
+                                    sistema se adapte al niño). <strong>Esta diferencia te dará 5 puntos en el
+                                        examen.</strong></p>
+                            </div>
+                            <div class="p-5 bg-cyan-50 rounded-xl border-l-4 border-cyan-500 shadow-sm">
+                                <h4 class="font-bold text-cyan-800">Barreras para el Aprendizaje</h4>
+                                <p class="text-sm">Identificar qué impide que el niño aprenda: ¿Es la infraestructura?
+                                    ¿Es la actitud del profe? ¿Es el currículo rígido?</p>
+                            </div>
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            <strong>⚠️ Persuasión:</strong> El examen pondrá casos de discriminación sutil. "El profesor
+                            decide que el niño con Síndrome de Down mejor se quede pintando mientras los demás ven
+                            matemáticas". <strong>ESTO ES ILEGAL Y ES ERROR EN EL EXAMEN.</strong> El niño debe recibir
+                            el contenido con ajustes. ¿Quieres aprender a diseñar esos ajustes? Nuestro simulacro
+                            incluye la <strong>"Guía Rápida de Ajustes Razonables"</strong>.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- PIAR y DUA Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-teal-700 mb-6 flex items-center gap-3">
+                        <span class="bg-teal-100 p-3 rounded-xl"><i class="fas fa-tools"></i></span>
+                        Herramientas: PIAR y DUA
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            Son tus dos mejores amigos para que no te demanden y para que tus alumnos aprendan de
+                            verdad.
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                <h5 class="font-bold text-gray-800 mb-2">PIAR (Plan Individual)</h5>
+                                <p class="text-xs">Usa esta herramienta cuando el DUA no es suficiente. Es un documento
+                                    legal donde registras las metas y los ajustes específicos para UN estudiante.</p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                <h5 class="font-bold text-gray-800 mb-2">DUA (Diseño Universal)</h5>
+                                <p class="text-xs">Enfoque preventivo. Diseñas tu clase pensando en que TODOS pueden
+                                    tener dificultades. Múltiples formas de representación, expresión y motivación.</p>
+                            </div>
+                        </div>
+                        <div class="bg-emerald-600 text-white p-6 rounded-xl shadow-lg">
+                            <h4 class="font-bold mb-2"><i class="fas fa-lightbulb mr-2"></i>Docente Altamente Inclusivo
+                            </h4>
+                            <p class="text-sm">La CNSC busca docentes con <strong>sensibilidad social alta</strong>. En
+                                la prueba psicotécnica, las respuestas que demuestren interés por los más vulnerables
+                                siempre puntúan alto. ¿Quieres el listado de frases clave de inclusión? Pregúntale a
+                                nuestra IA Especializada.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CTA Section Central -->
+                <article
+                    class="bg-gradient-to-r from-cyan-600 via-teal-700 to-emerald-900 rounded-2xl shadow-xl p-8 text-white animate-fade-in-up">
+                    <div class="text-center">
+                        <i class="fas fa-child text-6xl mb-4 opacity-80"></i>
+                        <h3 class="text-3xl font-extrabold mb-4">¿Te sientes un Docente Inclusivo?</h3>
+                        <p class="text-lg text-cyan-100 mb-6 max-w-2xl mx-auto">
+                            No dejes que el desconocimiento de la norma te quite tu puesto. Entrena con casos reales de
+                            <strong>Aulas Diversas</strong> en nuestro simulacro y conviértete en el referente de
+                            inclusión que el país necesita.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://wa.me/573124114522?text=Quiero%20el%20simulacro%20de%20inclusion%20y%20normativa"
+                                class="bg-white text-cyan-700 px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fab fa-whatsapp text-2xl"></i> Quiero el Simulacro de Inclusión
+                            </a>
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 border-2 border-white/30">
+                                <i class="fas fa-robot text-xl"></i> Hablar con la IA
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <!-- Data Card -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-cyan-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-universal-access text-cyan-500"></i> Los 3 Pilares del DUA
+                    </h4>
+                    <div class="space-y-3">
+                        <div class="p-3 bg-cyan-50 rounded-lg">
+                            <div class="font-bold text-[10px] uppercase text-cyan-700">Representación</div>
+                            <p class="text-[9px] text-cyan-600 italic">"El QUÉ del aprendizaje"</p>
+                        </div>
+                        <div class="p-3 bg-teal-50 rounded-lg">
+                            <div class="font-bold text-[10px] uppercase text-teal-700">Acción y Expresión</div>
+                            <p class="text-[9px] text-teal-600 italic">"El CÓMO del aprendizaje"</p>
+                        </div>
+                        <div class="p-3 bg-emerald-50 rounded-lg">
+                            <div class="font-bold text-[10px] uppercase text-emerald-700">Implicación</div>
+                            <p class="text-[9px] text-emerald-600 italic">"El PORQUÉ del aprendizaje"</p>
+                        </div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="block bg-gradient-to-r from-purple-600 to-purple-700 text-white p-4 rounded-xl text-center hover-lift font-semibold mb-3">
+                        <i class="fas fa-robot text-2xl mb-1 block"></i>
+                        IA Especializada
+                    </a>
+
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl text-center hover-lift font-semibold shadow-lg">
+                        <i class="fab fa-whatsapp text-2xl mb-1 block"></i>
+                        ¡Hacer Simulacro!
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="periodo_prueba.html" class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <i class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">Periodo de
+                        Prueba</span></div>
+            </a>
+            <span class="text-gray-400 text-sm">14 de 15</span>
+            <a href="recursos_adicionales.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">Recursos Adicionales</span></div>
+                <i class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! 🌈 ¿Te suena a chino el PIAR o el DUA? ¡Te los traduzco de volada!
+                Entrena con nuestro simulacro o deja que la <a
+                    href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="underline font-bold">IA Especializada</a> te de los ejemplos más claros por nivel educativo.
+            </div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Escribe tu pregunta..." class="chat-input">
+                <button type="submit" class="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrategias de Estudio de Alto Rendimiento | Portal CNSC</title>
+    <meta name="description"
+        content="Aprende las mejores técnicas de estudio para el concurso docente: lectura rápida, mapas mentales, gestión del tiempo y simulacros de alto impacto.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 93.33%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fas fa-robot"></i> IA Especializada
+                </a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fab fa-whatsapp"></i> Simulacro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">Estrategias de Estudio</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-rose-500 via-rose-600 to-pink-700 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm">
+                    <i class="fas fa-brain mr-2"></i>Módulo 14 de 15
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Estrategias de Estudio de Alto
+                    Rendimiento</h2>
+                <p class="text-xl text-rose-100 max-w-3xl leading-relaxed">
+                    No estudies más duro, estudia <strong>más inteligente</strong>. La diferencia entre el éxito y el
+                    fracaso no es la cantidad de horas, sino la efectividad de tu método. ¿Estás listo para hackear tu
+                    aprendizaje y asegurar tu plaza?
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">3x</span><span class="text-sm block">Más retención</span></div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">50%</span><span class="text-sm block">Menos tiempo</span></div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale">
+                        <i class="fas fa-robot"></i> Consultar IA Especializada
+                    </a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Quiero%20optimizar%20mi%20estudio%20con%20el%20simulacro"
+                    class="simulacro-btn">
+                    <i class="fas fa-play-circle"></i> ¡Evalúa tu Método con el Simulacro!
+                </a>
+            </div>
+        </section>
+
+        <!-- Persuasive Alert -->
+        <div
+            class="bg-gradient-to-r from-rose-50 to-pink-50 border-l-4 border-rose-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-rose-500 text-white p-3 rounded-full shrink-0"><i class="fas fa-fire text-xl"></i></div>
+                <div>
+                    <h3 class="font-bold text-rose-800 text-lg mb-2">🔥 La Ilusión de Competencia: El Error más Caro
+                    </h3>
+                    <p class="text-rose-700 leading-relaxed">Leer y releer es la técnica menos efectiva. Muchos
+                        aspirantes llegan al examen creyendo que saben porque "leyeron todo", pero al ver las preguntas,
+                        se bloquean. <strong>Esto se llama ilusión de competencia.</strong> La única forma real de
+                        romperla es mediante el <em>Active Recall</em> y los simulacros. ¿Te vas a arriesgar a descubrir
+                        tus vacíos el día del examen oficial?</p>
+                    <a href="https://wa.me/573124114522"
+                        class="inline-block mt-3 text-rose-800 font-semibold hover:text-rose-900 border-b-2 border-rose-200">Prueba
+                        nuestro simulacro y descubre lo que realmente sabes →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift">
+                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&q=80"
+                    alt="Técnicas de estudio">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🧠 Métodos Científicos</p>
+                    <p class="text-white/80 text-sm">Optimización de la memoria</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift">
+                <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&q=80" alt="Planificación">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">📅 Gestión del Tiempo</p>
+                    <p class="text-white/80 text-sm">Semanas de preparación táctica</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift">
+                <img src="https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?w=600&q=80" alt="Éxito">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🎯 Enfoque en Resultados</p>
+                    <p class="text-white/80 text-sm">Simulacros de alta fidelidad</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- Active Recall & Spaced Repetition -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-rose-700 mb-6 flex items-center gap-3">
+                        <span class="bg-rose-100 p-3 rounded-xl"><i class="fas fa-redo-alt"></i></span>
+                        La Ciencia del Aprendizaje: Active Recall
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            El cerebro no aprende almacenando información, sino <strong>recuperándola</strong>. La
+                            técnica más poderosa para el concurso docente es el <em>Active Recall</em> (Evocación
+                            Activa). Consiste en forzar a tu cerebro a recordar la información sin mirar tus apuntes.
+                        </p>
+
+                        <div class="bg-rose-50 border-l-4 border-rose-500 p-6 rounded-r-xl my-6">
+                            <h4 class="font-bold text-rose-800 mb-3">¿Cómo aplicarlo correctamente?</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-rose-500 mt-1"></i><span><strong>Cierra el
+                                            libro:</strong> Después de leer una norma o concepto, cierra todo e intenta
+                                        explicarlo con tus palabras.</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-rose-500 mt-1"></i><span><strong>Usa
+                                            Simulacros:</strong> El simulacro es la máxima expresión del Active Recall.
+                                        Te obliga a tomar decisiones bajo presión.</span></li>
+                                <li class="flex items-start gap-3"><i
+                                        class="fas fa-check-circle text-rose-500 mt-1"></i><span><strong>Tarjetas de
+                                            Repaso (Flashcards):</strong> Ideales para recordar fechas de decretos o
+                                        definiciones de la Ley 115.</span></li>
+                            </ul>
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            Complementa esto con la <strong>Repetición Espaciada</strong>. No estudies todo en un día.
+                            Revisa el contenido después de 24 horas, luego después de 3 días, y luego semanalmente. Esto
+                            combate la "Curva del Olvido" de Ebbinghaus y garantiza que la información esté fresca el
+                            día del examen.
+                        </p>
+                    </div>
+
+                    <div class="mt-6 p-4 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl border border-blue-200">
+                        <p class="text-blue-800 font-medium"><i class="fas fa-info-circle mr-2"></i><strong>Dato
+                                Perturbador:</strong> El cerebro olvida el 50% de lo aprendido en menos de una hora si
+                            no hay una estrategia de recuperación activa. El simulacro detiene esta pérdida
+                            inmediatamente.</p>
+                    </div>
+                </article>
+
+                <!-- Técnica Pomodoro & Gestión del Tiempo -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-hope mb-6 flex items-center gap-3">
+                        <span class="bg-green-100 p-3 rounded-xl"><i class="fas fa-hourglass-start"></i></span>
+                        Gestión del Tiempo: Máxima Productividad Docente
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            Si eres docente en ejercicio o padre/madre de familia, el tiempo es tu recurso más escaso.
+                            Necesitas bloques de <strong>enfoque profundo</strong>. La distracción es el lujo que no
+                            puedes permitirte si quieres ganar este concurso.
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                            <div class="bg-green-50 p-5 rounded-xl border border-green-200">
+                                <h4 class="font-bold text-green-800 mb-2">⏳ Pomodoro Modificado</h4>
+                                <p class="text-sm">Estudia 50 minutos concentrado y descansa 10. Durante esos 50
+                                    minutos, el celular no existe. Haz 4 bloques así al día.</p>
+                            </div>
+                            <div class="bg-green-50 p-5 rounded-xl border border-green-200">
+                                <h4 class="font-bold text-green-800 mb-2">⚡ Micro-aprendizaje</h4>
+                                <p class="text-sm">¿Tienes 15 minutos libres en el bus o en descanso? Mira un video
+                                    sobre un decreto o resuelve 5 preguntas de nuestro simulacro móvil.</p>
+                            </div>
+                        </div>
+
+                        <h4 class="font-bold text-xl text-gray-800 mt-6">La Regla del 80/20 (Pareto)</h4>
+                        <p>El 80% de las preguntas del examen vendrán del 20% más importante del contenido: Lectura
+                            Crítica, Razonamiento, Legislación Básica y Competencias Pedagógicas. <strong>Enfoca tu
+                                energía allí.</strong> No pierdas días memorizando resoluciones oscuras que nunca han
+                            caído en un examen.</p>
+
+                        <div class="bg-amber-50 p-5 rounded-xl border border-amber-200 mt-4">
+                            <p class="text-amber-800"><strong>💡 PERSUASIÓN:</strong> ¿Sabes cuál es ese 20% crítico?
+                                Nosotros sí. Nuestros simulacros están filtrados para mostrarte EXACTAMENTE lo que sale
+                                con más frecuencia. Ahorra semanas de estudio inútil.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Simulacros Tácticos Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-blue-700 mb-6 flex items-center gap-3">
+                        <span class="bg-blue-100 p-3 rounded-xl"><i class="fas fa-vial"></i></span>
+                        Simulacros Tácticos: El Arma Secreta
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            Un simulacro no es solo para "ver qué tal te va". Es una herramienta de
+                            <strong>desensibilización sistemática</strong> y mejora técnica. Debes tratar cada simulacro
+                            como si fuera la prueba real.
+                        </p>
+
+                        <div class="space-y-4 my-6">
+                            <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-xl hover-scale transition">
+                                <span
+                                    class="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0">1</span>
+                                <div>
+                                    <strong>Condiciones Reales:</strong> Siéntate en un lugar tranquilo, pon un
+                                    cronómetro de 5 horas y no uses el celular. Solo tú y el examen.
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-xl hover-scale transition">
+                                <span
+                                    class="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0">2</span>
+                                <div>
+                                    <strong>Análisis de Error:</strong> Este es el secreto de los ganadores. Al
+                                    terminar, no solo veas el puntaje. Revisa por qué fallaste cada pregunta: ¿Fue falta
+                                    de conocimiento?, ¿mala lectura?, ¿falta de tiempo?
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4 p-4 bg-gray-50 rounded-xl hover-scale transition">
+                                <span
+                                    class="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold shrink-0">3</span>
+                                <div>
+                                    <strong>Retroalimentación Instantánea:</strong> Estudia la respuesta correcta
+                                    inmediatamente. Esto crea una conexión neuronal que evita que cometas el mismo error
+                                    dos veces.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white p-8 rounded-2xl text-center shadow-lg">
+                            <h4 class="text-2xl font-bold mb-4">¿Quieres un Simulacro Nivel Dios?</h4>
+                            <p class="mb-6">Nuestros simulacros en WhatsApp te dan retroalimentación inmediata,
+                                explicaciones detalladas de cada respuesta y seguimiento de tu progreso. <strong>No es
+                                    solo una prueba, es un entrenador personal.</strong></p>
+                            <a href="https://wa.me/573124114522"
+                                class="bg-white text-blue-700 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition inline-block">¡Empieza
+                                mi Entrenamiento Ya!</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- IA & Recursos Modernos Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-purple-700 mb-6 flex items-center gap-3">
+                        <span class="bg-purple-100 p-3 rounded-xl"><i class="fas fa-rocket"></i></span>
+                        IA: Tu Copiloto hacia la Carrera Docente
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            Estamos en el siglo XXI. Prepararse solo con fotocopias es una desventaja táctica enorme. La
+                            <strong>Inteligencia Artificial</strong> puede resumir normas, explicarte temas complejos de
+                            pedagogía y crear ejercicios personalizados para ti.
+                        </p>
+
+                        <div class="bg-purple-50 p-6 rounded-xl border-t-4 border-purple-500">
+                            <h4 class="font-bold text-purple-800 mb-3">Nuestra IA Especializada puede:</h4>
+                            <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <li class="flex items-center gap-2"><i class="fas fa-check text-purple-600"></i>
+                                    Explicar el Decreto 1278 con ejemplos</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-check text-purple-600"></i>
+                                    Resolver dudas sobre el SIMO</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-check text-purple-600"></i>
+                                    Analizar casos de pedagogía</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-check text-purple-600"></i> Darte
+                                    consejos de estudio personalizados</li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-6 flex justify-center">
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-3">
+                                <i class="fas fa-robot text-2xl"></i> Entrar a la IA Especializada Ahora
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <!-- Progress Tracker -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-institutional mb-4"><i
+                            class="fas fa-clipboard-check text-rose-500 mr-2"></i>Tu Plan de Éxito</h4>
+                    <div class="space-y-4 text-sm">
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-rose-600 rounded">
+                            <span>Definir horario diario (min 2h)</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-rose-600 rounded">
+                            <span>Primer simulacro diagnóstico</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-rose-600 rounded">
+                            <span>Priorizar 20/20 de contenido</span>
+                        </label>
+                        <label
+                            class="flex items-center gap-3 p-3 bg-gray-50 rounded-lg cursor-pointer hover:bg-gray-100">
+                            <input type="checkbox" class="w-5 h-5 text-rose-600 rounded">
+                            <span>Revisión semanal con IA</span>
+                        </label>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <div class="text-center p-4 bg-rose-50 rounded-xl mb-4">
+                        <p class="text-rose-800 font-bold">⚠️ ¡Últimos cupos!</p>
+                        <p class="text-xs text-rose-600">Los simulacros con retroalimentación personalizada tienen alta
+                            demanda.</p>
+                    </div>
+
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-green-500 text-white p-4 rounded-xl text-center hover-lift font-bold mb-3 shadow-lg">
+                        <i class="fab fa-whatsapp text-2xl mb-1"></i><br>¡Inscríbete al Simulacro!
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="legislacion_inclusion.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition"><i
+                    class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">Legislación e
+                        Inclusión</span></div>
+            </a>
+            <span class="text-gray-400 text-sm">14 de 15</span>
+            <a href="recursos_adicionales.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">Recursos Adicionales</span></div><i
+                    class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! 🧠 ¿Quieres hackear tu estudio para el examen? Te recomiendo probar el
+                simulacro ahora mismo o consultar con la <a
+                    href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="underline font-bold">IA Especializada</a>.</div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Escribe tu pregunta..." class="chat-input">
+                <button type="submit" class="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+</body>
+
+</html>

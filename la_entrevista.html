@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Entrevista: El Toque Humano | Portal CNSC</title>
+    <meta name="description"
+        content="Domina la entrevista del concurso docente. Comunicación no verbal, lenguaje profesional, manejo de objeciones y seguridad ante el jurado. Gana tu plaza hoy.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { institutional: '#1a365d', hope: '#2f855a', accent: '#ed8936' } } } }</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body class="bg-gray-50">
+    <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" style="width: 80%"></div>
+    </div>
+    <div class="timer-container animate-fade-in-scale">
+        <div class="timer-display"><i class="fas fa-clock"></i><span id="study-timer">00:00:00</span></div>
+    </div>
+
+    <header class="gradient-card text-white py-6">
+        <div class="container mx-auto px-4 flex items-center justify-between flex-wrap gap-4">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="bg-white/20 p-3 rounded-xl"><i class="fas fa-graduation-cap text-2xl"></i></div>
+                <h1 class="font-bold text-xl">Portal CNSC</h1>
+            </a>
+            <div class="flex items-center gap-3">
+                <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fas fa-robot"></i> IA Especializada
+                </a>
+                <a href="https://wa.me/573124114522"
+                    class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded-full font-semibold flex items-center gap-2 transition hover-scale">
+                    <i class="fab fa-whatsapp"></i> Simulacro
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 narration-content">
+        <nav class="mb-6 animate-fade-in-up">
+            <ol class="flex items-center gap-2 text-sm">
+                <li><a href="index.html" class="text-institutional hover:text-hope"><i class="fas fa-home"></i>
+                        Inicio</a></li>
+                <li class="text-gray-400">/</li>
+                <li class="font-medium text-gray-700">La Entrevista</li>
+            </ol>
+        </nav>
+
+        <section class="bg-white rounded-3xl shadow-xl overflow-hidden mb-10 animate-fade-in-up">
+            <div
+                class="bg-gradient-to-r from-red-600 via-rose-700 to-pink-800 p-8 md:p-12 text-white relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2">
+                </div>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm mb-4 inline-block backdrop-blur-sm">
+                    <i class="fas fa-comments mr-2"></i>Módulo 12 de 15
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">La Entrevista: Convence al Jurado
+                </h2>
+                <p class="text-xl text-rose-100 max-w-3xl leading-relaxed">
+                    Has pasado lo más difícil, pero no bajes la guardia. La entrevista es donde dejas de ser un código
+                    de aspirante para convertirte en un <strong>colega para el jurado</strong>. Aquí se evalúa tu
+                    comunicación, tu seguridad y tu coherencia. ¿Eres el docente que inspirará a la próxima generación?
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span class="text-2xl font-bold">10
+                            pts</span><span class="text-sm block">Peso directo</span></div>
+                    <div class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg"><span
+                            class="text-2xl font-bold">CARA</span><span class="text-sm block">A cara</span></div>
+                </div>
+            </div>
+            <div
+                class="p-6 bg-gradient-to-r from-gray-50 to-gray-100 flex flex-wrap items-center gap-4 justify-between">
+                <div class="flex flex-wrap gap-3">
+                    <button id="narrate-btn" class="narrate-btn"><i class="fas fa-volume-up"></i> Narrar esta
+                        página</button>
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold flex items-center gap-2 hover:bg-purple-700 transition hover-scale">
+                        <i class="fas fa-robot"></i> Consultar IA Especializada
+                    </a>
+                </div>
+                <a href="https://wa.me/573124114522?text=Quiero%20preparar%20mi%20entrevista%20con%20el%20simulacro"
+                    class="simulacro-btn">
+                    <i class="fas fa-play-circle"></i> ¡Entrena tu Entrevista con el Simulacro!
+                </a>
+            </div>
+        </section>
+
+        <!-- Persuasive Alert -->
+        <div
+            class="bg-gradient-to-r from-red-50 to-rose-50 border-l-4 border-red-500 p-6 rounded-r-2xl mb-10 animate-fade-in-up">
+            <div class="flex items-start gap-4">
+                <div class="bg-red-500 text-white p-3 rounded-full shrink-0"><i
+                        class="fas fa-microphone-alt text-xl"></i></div>
+                <div>
+                    <h3 class="font-bold text-red-800 text-lg mb-2">🎙️ El Miedo Escénico puede ser tu fin</h3>
+                    <p class="text-red-700 leading-relaxed">¿Sabías que un jurado decide si le gustas en los primeros
+                        <strong>90 segundos</strong> de conversación? Si entras cabizbajo, hablas muy pasito o no miras
+                        a los ojos, ya estás enviando un mensaje de inseguridad. La entrevista no es para repetir tu
+                        hoja de vida, es para demostrar que tienes la <strong>personalidad y el carácter</strong> para
+                        manejar un salón de 40 estudiantes inquietos. <strong>No dejes que los nervios te quiten lo que
+                            tanto te costó ganar.</strong></p>
+                    <a href="https://wa.me/573124114522"
+                        class="inline-block mt-3 text-red-800 font-semibold hover:text-red-900 border-b-2 border-red-200">¿Quieres
+                        saber qué preguntas te van a corchar? Entra al simulacro →</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="image-card h-72 animate-fade-in-left delay-100 hover-lift">
+                <img src="https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?w=600&q=80" alt="Lenguaje Corporal">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🕺 Lenguaje Corporal</p>
+                    <p class="text-white/80 text-sm">Postura, mirada y gestos de éxito</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-up delay-200 hover-lift">
+                <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600&q=80" alt="Expresión Oral">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🗣️ Dicción y Profesionalismo</p>
+                    <p class="text-white/80 text-sm">Uso de terminología técnica educativa</p>
+                </div>
+            </div>
+            <div class="image-card h-72 animate-fade-in-right delay-300 hover-lift">
+                <img src="https://images.unsplash.com/photo-1518331647614-7a1f04cd34cf?w=600&q=80" alt="Seguridad">
+                <div class="overlay">
+                    <p class="text-white font-semibold text-lg">🛡️ Control Emocional</p>
+                    <p class="text-white/80 text-sm">Manejo de situaciones de estrés</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+            <div class="lg:col-span-2 space-y-8">
+
+                <!-- Estructura de la Entrevista Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-red-700 mb-6 flex items-center gap-3">
+                        <span class="bg-red-100 p-3 rounded-xl"><i class="fas fa-stream"></i></span>
+                        Las 3 Partes de una Entrevista Exitosa
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            No es una charla informal. Es una evaluación técnica con un protocolo definido.
+                        </p>
+
+                        <div class="space-y-6 my-6">
+                            <div
+                                class="flex items-start gap-4 p-5 bg-rose-50 rounded-xl border-l-4 border-rose-400 shadow-sm">
+                                <div>
+                                    <h4 class="font-bold text-rose-800">1. Apertura y Presentación</h4>
+                                    <p class="text-sm">¿Quién eres y por qué estás aquí? Debes resumir tu vocación en 30
+                                        segundos. <strong>Impacto inmediato.</strong></p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex items-start gap-4 p-5 bg-red-50 rounded-xl border-l-4 border-red-400 shadow-sm">
+                                <div>
+                                    <h4 class="font-bold text-red-800">2. Análisis de Conflictos (Casuística)</h4>
+                                    <p class="text-sm">Te pondrán un caso: "Un rector te pide algo ilegal, ¿qué haces?".
+                                        Aquí evalúan tu ética y conocimiento de la norma en tiempo real.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex items-start gap-4 p-5 bg-pink-50 rounded-xl border-l-4 border-pink-400 shadow-sm">
+                                <div>
+                                    <h4 class="font-bold text-pink-800">3. Visión de Institución</h4>
+                                    <p class="text-sm">¿Cómo aportarás al colegio? Se mide tu compromiso con la
+                                        comunidad y el PEI.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="text-lg leading-relaxed">
+                            <strong>⚠️ Persuasión:</strong> El mayor error es dárselas de "sábelotodo". El jurado busca
+                            a alguien humilde pero firme. Alguien que sepa trabajar en equipo. Nuestro simulacro incluye
+                            una <strong>Guía de Respuestas Asertivas</strong> para que sepas qué decir hasta cuando no
+                            sabes la respuesta.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Tips de Imagen y Comunicación Section -->
+                <article class="bg-white rounded-2xl shadow-lg p-8 animate-fade-in-up">
+                    <h3 class="text-2xl font-bold text-rose-700 mb-6 flex items-center gap-3">
+                        <span class="bg-rose-100 p-3 rounded-xl"><i class="fas fa-user-tie"></i></span>
+                        Cómo "Venderte" como el Mejor Docente
+                    </h3>
+                    <div class="prose max-w-none text-gray-700 space-y-4">
+                        <p class="text-lg leading-relaxed">
+                            La imagen no es solo la ropa, es la <strong>proyección profesional</strong>.
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                <h5 class="font-bold text-gray-800 mb-2">Vestimenta</h5>
+                                <p class="text-xs">Usa colores sobrios (azul oscuro, gris, blanco). Transmiten autoridad
+                                    y confianza. Evita accesorios llamativos que distraigan del mensaje.</p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                <h5 class="font-bold text-gray-800 mb-2">Pausas Activas</h5>
+                                <p class="text-xs">No respondas corriendo. Respira, piensa 2 segundos y responde. Esto
+                                    demuestra que eres una persona reflexiva y equilibrada.</p>
+                            </div>
+                        </div>
+                        <div class="bg-amber-100 p-6 rounded-xl border-l-4 border-amber-500">
+                            <h4 class="font-bold text-amber-800 mb-2"><i class="fas fa-lightbulb mr-2"></i>El Truco de
+                                la IA</h4>
+                            <p class="text-sm">Carga tus posibles respuestas a nuestra IA Especializada y pídile que te
+                                las corrija para que suenen más <strong>institucionales y menos personales</strong>. El
+                                cambio puede significar pasar de un 7.0 a un 10.0 en la entrevista.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CTA Section Central -->
+                <article
+                    class="bg-gradient-to-r from-red-600 via-rose-700 to-pink-900 rounded-2xl shadow-xl p-8 text-white animate-fade-in-up">
+                    <div class="text-center">
+                        <i class="fas fa-star text-6xl mb-4 opacity-80"></i>
+                        <h3 class="text-3xl font-extrabold mb-4">¿Te atreverías a presentarte sin ensayar?</h3>
+                        <p class="text-lg text-rose-100 mb-6 max-w-2xl mx-auto">
+                            No dejes tu futuro al azar. Ensaya con nuestro <strong>Simulador de Entrevista CNSC</strong>
+                            y recibe retroalimentación en tiempo real sobre tu tono, contenido y seguridad.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="https://wa.me/573124114522?text=Quiero%20entrenar%20mi%20entrevista%20con%20casos%20reales"
+                                class="bg-white text-red-700 px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 shadow-lg">
+                                <i class="fab fa-whatsapp text-2xl"></i> Quiero el Simulacro de Entrevista
+                            </a>
+                            <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                                target="_blank"
+                                class="bg-purple-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover-lift transition flex items-center justify-center gap-2 border-2 border-white/30">
+                                <i class="fas fa-robot text-xl"></i> Consultar a la IA
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="space-y-6">
+                <!-- Data Card -->
+                <div class="bg-white rounded-2xl shadow-lg p-6 animate-fade-in-right sticky top-24">
+                    <h4 class="font-bold text-lg text-rose-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-tasks text-red-500"></i> Checklist Pre-Entrevista
+                    </h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-2 text-xs"><i class="fas fa-check-circle text-green-500"></i>
+                            Conocer el PEI del colegio.</li>
+                        <li class="flex items-center gap-2 text-xs"><i class="fas fa-check-circle text-green-500"></i>
+                            Repasar el Manual de Convivencia.</li>
+                        <li class="flex items-center gap-2 text-xs"><i class="fas fa-check-circle text-green-500"></i>
+                            Preparar "Tu Porqué" docente.</li>
+                        <li class="flex items-center gap-2 text-xs"><i class="fas fa-check-circle text-green-500"></i>
+                            Revisar noticias de educación.</li>
+                    </ul>
+
+                    <div class="section-divider"></div>
+
+                    <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e"
+                        target="_blank"
+                        class="block bg-gradient-to-r from-purple-600 to-purple-700 text-white p-4 rounded-xl text-center hover-lift font-semibold mb-3">
+                        <i class="fas fa-robot text-2xl mb-1 block"></i>
+                        IA Especializada
+                    </a>
+
+                    <a href="https://wa.me/573124114522"
+                        class="block bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-xl text-center hover-lift font-semibold shadow-lg">
+                        <i class="fab fa-whatsapp text-2xl mb-1 block"></i>
+                        ¡Hacer Simulacro!
+                    </a>
+                </div>
+            </aside>
+        </div>
+
+        <nav class="flex flex-col md:flex-row justify-between items-center gap-4 p-6 bg-white rounded-2xl shadow-lg">
+            <a href="valoracion_antecedentes.html"
+                class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <i class="fas fa-arrow-left text-2xl"></i>
+                <div><span class="text-xs text-gray-400">Anterior</span><span class="block font-semibold">Valoración de
+                        Antecedentes</span></div>
+            </a>
+            <span class="text-gray-400 text-sm">12 de 15</span>
+            <a href="periodo_prueba.html" class="flex items-center gap-3 text-institutional hover:text-hope transition">
+                <div class="text-right"><span class="text-xs text-gray-400">Siguiente</span><span
+                        class="block font-semibold">Periodo de Prueba</span></div>
+                <i class="fas fa-arrow-right text-2xl"></i>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="bg-institutional text-white py-8 mt-12 text-center">
+        <p class="text-blue-200">Portal de Apoyo Concurso Docente CNSC Colombia</p>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+            class="ai-btn" title="IA Especializada"><i class="fas fa-robot"></i></a>
+        <a href="https://wa.me/573124114522" class="whatsapp-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <button id="chat-toggle-btn" class="chat-toggle-btn" title="Chatbot"><i
+                class="fas fa-comment-dots"></i></button>
+    </div>
+
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center"><i
+                        class="fas fa-robot"></i></div>
+                <div>
+                    <h4 class="font-bold">Asistente CNSC</h4>
+                    <p class="text-xs text-blue-200"><span
+                            class="w-2 h-2 bg-green-400 rounded-full inline-block animate-pulse"></span> En línea</p>
+                </div>
+            </div>
+            <button id="chat-close-btn" class="w-8 h-8 bg-white/20 rounded-full"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages custom-scrollbar">
+            <div class="chat-bubble bot">¡Hola! 🎙️ ¿Te muerdes las uñas de pensar en la entrevista? ¡Tranquilo! Ensaya
+                tus respuestas con nuestro simulacro o deja que la <a
+                    href="https://notebooklm.google.com/notebook/2584ddb7-61f6-4e90-a703-28d0c5d3905e" target="_blank"
+                    class="underline font-bold">IA Especializada</a> te haga una entrevista de prueba hoy mismo.</div>
+        </div>
+        <div class="chat-input-container">
+            <form id="chat-form" class="chat-input-form">
+                <input type="text" id="chat-input" placeholder="Escribe tu pregunta..." class="chat-input">
+                <button type="submit" class="chat-send-btn"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/shared.js"></script>
+</body>
+
+</html>
